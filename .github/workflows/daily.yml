@@ -1,0 +1,103 @@
+name: Gaming Daily – aggiornamento
+
+on:
+  schedule:
+    # GitHub usa UTC. 15:30 a Roma = 14:30 UTC (ora solare) o 13:30 UTC (ora legale).
+    # Partono entrambi; scripts/should-run.mjs lascia proseguire solo quello giusto.
+    - cron: '30 13 * * *'
+    - cron: '30 14 * * *'
+  workflow_dispatch: {}        # pulsante "Run workflow" per un aggiornamento manuale
+  push:
+    branches: [main]
+    paths: ['index.html', 'config/**']   # ripubblica il sito quando modifichi il frontend
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: gaming-daily
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Controllo orario (15:30 Europe/Rome)
+        id: gate
+        run: node scripts/should-run.mjs "${{ github.event.schedule }}"
+
+      - name: Installa dipendenze
+        if: steps.gate.outputs.run == 'true'
+        run: npm ci
+
+      - name: Raccogli notizie
+        id: collect
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: node scripts/collect.mjs
+
+      - name: Salva dati nel repository (storico)
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name  "gaming-daily-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica ai dati."
+            exit 0
+          fi
+          git commit -m "Aggiornamento notizie $(TZ=Europe/Rome date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 5
+          done
+          echo "::error::Impossibile salvare i dati nel repository"
+          exit 1
+
+      - name: Segnala errore di raccolta
+        if: steps.gate.outputs.run == 'true' && steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::La raccolta notizie è fallita: vedi data/status.json e il log del passo 'Raccogli notizie'."
+          exit 1
+
+  deploy:
+    needs: collect
+    # Pubblica dopo una raccolta (anche fallita, per mostrare l'errore sul sito) o dopo un push.
+    if: always() && (github.event_name == 'push' || needs.collect.outputs.run == 'true')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # include il commit dei dati appena creato
+
+      - name: Prepara il sito
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r data _site/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
