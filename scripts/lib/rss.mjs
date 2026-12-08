@@ -1,5 +1,5 @@
 import { XMLParser } from 'fast-xml-parser';
-import { fetchWithTimeout, cleanText, excerpt, toIso, normalizeTitle } from './util.mjs';
+import { fetchWithTimeout, cleanText, excerpt, toIso, normalizeTitle, decodeEntities } from './util.mjs';
 import { categorize } from './categorize.mjs';
 
 const parser = new XMLParser({
@@ -7,24 +7,26 @@ const parser = new XMLParser({
   attributeNamePrefix: '@_',
   textNodeName: '#text',
   cdataPropName: '#cdata',
-  processEntities: true,
-  htmlEntities: true,
+  // Le entità vengono decodificate da noi: alcuni feed (es. Steam) superano il limite di sicurezza del parser.
+  processEntities: false,
 });
 
 const arr = (x) => (x == null ? [] : Array.isArray(x) ? x : [x]);
 const txt = (x) => {
   if (x == null) return '';
-  if (typeof x === 'string' || typeof x === 'number') return String(x);
+  if (typeof x === 'string' || typeof x === 'number') return decodeEntities(String(x));
   if (Array.isArray(x)) return txt(x[0]);
-  return String(x['#cdata'] ?? x['#text'] ?? '');
+  if (x['#cdata'] != null) return String(x['#cdata']);
+  return decodeEntities(String(x['#text'] ?? ''));
 };
+const attr = (v) => (v == null ? v : decodeEntities(String(v)));
 
 function pickLink(item) {
-  if (typeof item.link === 'string') return item.link.trim();
+  if (typeof item.link === 'string') return attr(item.link).trim();
   for (const l of arr(item.link)) {
-    if (typeof l === 'string') return l.trim();
-    if (l?.['@_href'] && (!l['@_rel'] || l['@_rel'] === 'alternate')) return l['@_href'];
-    if (l?.['#text']) return l['#text'].trim();
+    if (typeof l === 'string') return attr(l).trim();
+    if (l?.['@_href'] && (!l['@_rel'] || l['@_rel'] === 'alternate')) return attr(l['@_href']);
+    if (l?.['#text']) return attr(l['#text']).trim();
   }
   const guid = txt(item.guid);
   return /^https?:\/\//.test(guid) ? guid : '';
@@ -32,8 +34,8 @@ function pickLink(item) {
 
 function pickImage(item, html) {
   const media = arr(item['media:content']).concat(arr(item['media:thumbnail']));
-  for (const m of media) if (m?.['@_url'] && !/\.(mp4|webm|mp3)(\?|$)/i.test(m['@_url'])) return m['@_url'];
-  for (const e of arr(item.enclosure)) if (e?.['@_url'] && /^image\//.test(e['@_type'] || 'image/')) return e['@_url'];
+  for (const m of media) if (m?.['@_url'] && !/\.(mp4|webm|mp3)(\?|$)/i.test(m['@_url'])) return attr(m['@_url']);
+  for (const e of arr(item.enclosure)) if (e?.['@_url'] && /^image\//.test(e['@_type'] || 'image/')) return attr(e['@_url']);
   const m = /<img[^>]+src=["'](https?:\/\/[^"']+)["']/i.exec(html);
   return m ? m[1] : null;
 }
