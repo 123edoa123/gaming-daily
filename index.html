@@ -297,7 +297,9 @@ footer a { color: var(--muted); }
 
 <footer>
   <div class="wrap">
-    GAMING DAILY – 123edoa · Aggiornamento automatico ogni giorno alle 15:30 (Europe/Rome) · Notizie da Steam News e fonti ufficiali/giornalistiche: titoli e descrizioni sono estratti dalla fonte originale, linkata in ogni scheda.
+    © <span id="year">2026</span> 123edoa · GAMING DAILY. Tutti i diritti riservati.<br>
+    Aggiornamento automatico ogni giorno alle 15:30 (Europe/Rome). Le notizie appartengono alle rispettive fonti (Steam News, publisher e testate giornalistiche), linkate in ogni scheda. Non affiliato a Valve o Steam.
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   </div>
 </footer>
 
