@@ -1,8 +1,110 @@
 {
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
-  "lastRun": null,
-  "lastSuccessAt": null,
-  "lastSuccessRunId": null,
-  "runs": []
+  "lastRun": {
+    "runId": "2026-12-08T21:56:49.040Z",
+    "startedAt": "2026-12-08T21:56:49.040Z",
+    "finishedAt": "2026-12-08T21:56:52.120Z",
+    "durationSec": 3.1,
+    "ok": true,
+    "partial": true,
+    "newCount": 179,
+    "totalCount": 179,
+    "libraryMethod": "steam-api",
+    "libraryCount": 131,
+    "trigger": "workflow_dispatch",
+    "sources": [
+      {
+        "name": "Steam News API",
+        "ok": true,
+        "items": 114,
+        "detail": "55/55 giochi letti",
+        "error": null
+      },
+      {
+        "name": "PlayStation Blog",
+        "ok": true,
+        "items": 8,
+        "error": null
+      },
+      {
+        "name": "Xbox Wire",
+        "ok": true,
+        "items": 7,
+        "error": null
+      },
+      {
+        "name": "Steam Blog",
+        "ok": false,
+        "items": 0,
+        "error": "Entity expansion limit exceeded: 1205 > 1000"
+      },
+      {
+        "name": "PC Gamer",
+        "ok": true,
+        "items": 12,
+        "error": null
+      },
+      {
+        "name": "Eurogamer",
+        "ok": true,
+        "items": 12,
+        "error": null
+      },
+      {
+        "name": "Rock Paper Shotgun",
+        "ok": true,
+        "items": 4,
+        "error": null
+      },
+      {
+        "name": "VGC",
+        "ok": true,
+        "items": 7,
+        "error": null
+      },
+      {
+        "name": "GameSpot",
+        "ok": true,
+        "items": 12,
+        "error": null
+      },
+      {
+        "name": "Multiplayer.it",
+        "ok": true,
+        "items": 10,
+        "error": null
+      }
+    ],
+    "errors": [
+      {
+        "scope": "Steam Blog",
+        "message": "Entity expansion limit exceeded: 1205 > 1000",
+        "severity": "warning"
+      }
+    ],
+    "libraryAttempts": [
+      {
+        "method": "steam-api",
+        "ok": true
+      }
+    ]
+  },
+  "lastSuccessAt": "2026-12-08T21:56:52.120Z",
+  "lastSuccessRunId": "2026-12-08T21:56:49.040Z",
+  "runs": [
+    {
+      "runId": "2026-12-08T21:56:49.040Z",
+      "startedAt": "2026-12-08T21:56:49.040Z",
+      "finishedAt": "2026-12-08T21:56:52.120Z",
+      "durationSec": 3.1,
+      "ok": true,
+      "partial": true,
+      "newCount": 179,
+      "totalCount": 179,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "workflow_dispatch"
+    }
+  ]
 }
