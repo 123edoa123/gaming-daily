@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAMING DAILY – 123edoa</title>
+<meta name="description" content="Your daily gaming intelligence: le notizie videoludiche del giorno, con priorità alla tua libreria Steam.">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Cpath d='M14 40V24h8l6 8 6-8h8v16h-6v-8l-8 9-8-9v8z' fill='%23c8ff3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b0d10;
+  --bg-2: #11151a;
+  --panel: #151a20;
+  --panel-2: #1b2128;
+  --line: #262e37;
+  --line-2: #33404c;
+  --text: #e8edf2;
+  --muted: #8d99a6;
+  --dim: #5f6b78;
+  --accent: #c8ff3d;
+  --accent-ink: #0b0d10;
+  --hot: #ff4d8d;
+  --info: #5cc8ff;
+  --warn: #ffb547;
+  --err: #ff5d5d;
+  --radius: 14px;
+  --display: 'Chakra Petch', system-ui, sans-serif;
+  --body: 'IBM Plex Sans', system-ui, -apple-system, Segoe UI, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.55 var(--body);
+  background-image:
+    radial-gradient(1200px 500px at 85% -10%, rgba(200,255,61,.07), transparent 60%),
+    radial-gradient(900px 400px at -10% 0%, rgba(92,200,255,.06), transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+header.top { position: sticky; top: 0; z-index: 20; background: rgba(11,13,16,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top-in { display: flex; align-items: center; gap: 18px; padding: 14px 0; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
+.logo { width: 38px; height: 38px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font: 700 18px var(--display); transform: skewX(-8deg); }
+.brand h1 { margin: 0; font: 700 22px/1 var(--display); letter-spacing: .06em; }
+.brand h1 span { color: var(--accent); }
+.brand p { margin: 3px 0 0; font: 400 11.5px var(--mono); color: var(--muted); letter-spacing: .04em; }
+.meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font: 12px var(--mono); color: var(--muted); }
+.pill { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); white-space: nowrap; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--dim); }
+.dot.ok { background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.dot.warn { background: var(--warn); }
+.dot.err { background: var(--err); }
+.pill.new { border-color: rgba(255,77,141,.45); color: #ffd1e2; }
+.pill.new b { color: var(--hot); }
+.user { text-decoration: none; }
+.user:hover { border-color: var(--line-2); color: var(--text); }
+
+/* Tabs */
+nav.tabs { display: flex; gap: 4px; border-top: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+nav.tabs::-webkit-scrollbar { display: none; }
+.tab { background: none; border: 0; padding: 11px 14px; cursor: pointer; color: var(--muted); font: 600 13px var(--display); letter-spacing: .08em; text-transform: uppercase; border-bottom: 2px solid transparent; white-space: nowrap; }
+.tab:hover { color: var(--text); }
+.tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.tab .c { font: 11px var(--mono); color: var(--dim); margin-left: 6px; }
+
+main { padding: 22px 0 60px; }
+.view[hidden] { display: none; }
+
+/* Alerts */
+.alert { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; margin-bottom: 18px; border: 1px solid; font-size: 14px; }
+.alert.err { border-color: rgba(255,93,93,.4); background: rgba(255,93,93,.08); }
+.alert.warn { border-color: rgba(255,181,71,.35); background: rgba(255,181,71,.07); }
+.alert.info { border-color: rgba(92,200,255,.3); background: rgba(92,200,255,.06); }
+.alert b { font-weight: 600; }
+.alert .x { margin-left: auto; background: none; border: 0; color: var(--muted); cursor: pointer; font-size: 18px; line-height: 1; }
+.alert .lnk { background: none; border: 0; padding: 0; color: var(--info); cursor: pointer; text-decoration: underline; }
+
+/* Controls */
+.controls { display: grid; grid-template-columns: minmax(200px, 1fr) 220px 200px; gap: 10px; margin-bottom: 12px; }
+.field { position: relative; }
+.field input, .field select { width: 100%; height: 42px; padding: 0 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; outline: none; transition: border-color .15s; }
+.field input { padding-left: 36px; }
+.field input:focus, .field select:focus { border-color: var(--line-2); }
+.field svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--dim); pointer-events: none; }
+.field select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 17px) 19px, calc(100% - 12px) 19px; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 30px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.chip { height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; transition: all .15s; white-space: nowrap; }
+.chip:hover { color: var(--text); border-color: var(--line-2); }
+.chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.chip .n { font: 11px var(--mono); opacity: .6; margin-left: 4px; }
+.toggles { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 20px; }
+.toggle { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; border: 1px dashed var(--line-2); background: transparent; cursor: pointer; color: var(--muted); font-size: 13px; }
+.toggle[aria-pressed="true"] { border-style: solid; border-color: var(--accent); color: var(--accent); background: rgba(200,255,61,.06); }
+.result-count { margin-left: auto; font: 12px var(--mono); color: var(--dim); }
+.clear { background: none; border: 0; color: var(--info); cursor: pointer; font-size: 13px; padding: 0 4px; }
+
+/* Section heads */
+.sh { display: flex; align-items: baseline; gap: 12px; margin: 6px 0 12px; }
+.sh h2 { margin: 0; font: 700 15px var(--display); letter-spacing: .12em; text-transform: uppercase; }
+.sh .sub { font: 12px var(--mono); color: var(--dim); }
+.sh::after { content: ''; flex: 1; height: 1px; background: var(--line); align-self: center; }
+
+/* Featured */
+.featured { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-bottom: 30px; }
+.feat { position: relative; display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: var(--panel); border: 1px solid var(--line); text-decoration: none; transition: transform .2s ease, border-color .2s; min-height: 250px; }
+.feat:hover { transform: translateY(-3px); border-color: var(--line-2); }
+.feat .img { aspect-ratio: 460/215; background: var(--panel-2) center/cover no-repeat; position: relative; }
+.feat .img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(21,26,32,.95)); }
+.feat .body { padding: 0 14px 14px; margin-top: -26px; position: relative; z-index: 1; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.feat h3 { margin: 0; font: 600 15.5px/1.35 var(--body); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.feat .foot { margin-top: auto; font: 11.5px var(--mono); color: var(--dim); }
+
+/* News list */
+.day { margin-bottom: 26px; }
+.news { display: grid; grid-template-columns: 220px 1fr; gap: 16px; padding: 14px; border: 1px solid var(--line); background: var(--panel); border-radius: var(--radius); margin-bottom: 10px; transition: border-color .2s, background .2s; animation: rise .35s ease both; }
+.news:hover { border-color: var(--line-2); background: #171d24; }
+.news.lib { border-left: 3px solid var(--accent); }
+.thumb { aspect-ratio: 460/215; border-radius: 10px; background: var(--panel-2) center/cover no-repeat; overflow: hidden; display: block; position: relative; }
+.ph { position: absolute; inset: 0; display: grid; place-items: center; font: 700 28px var(--display); color: var(--line-2); background: repeating-linear-gradient(135deg, #182029 0 10px, #161c24 10px 20px); }
+.news .tags, .feat .tags { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.tag { font: 600 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 5px; background: var(--panel-2); color: var(--muted); border: 1px solid var(--line); }
+.tag.cat { color: var(--text); }
+.tag.lib { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.tag.new { background: rgba(255,77,141,.14); color: var(--hot); border-color: rgba(255,77,141,.4); }
+.tag.off { color: var(--info); border-color: rgba(92,200,255,.3); }
+.game { font: 600 12.5px var(--display); letter-spacing: .05em; color: var(--accent); text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; }
+.game:hover { text-decoration: underline; }
+.news h3 { margin: 6px 0 4px; font: 600 16.5px/1.35 var(--body); }
+.news h3 a { text-decoration: none; }
+.news h3 a:hover { color: var(--accent); }
+.news p { margin: 0 0 8px; color: #b6c0ca; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.src { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; font: 12px var(--mono); color: var(--dim); }
+.src a { color: var(--info); text-decoration: none; }
+.src a:hover { text-decoration: underline; }
+.more { display: block; margin: 18px auto 0; height: 42px; padding: 0 22px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--panel); cursor: pointer; font: 600 13px var(--display); letter-spacing: .08em; text-transform: uppercase; }
+.more:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Cat colors */
+.c-patch { --c: #5cc8ff; } .c-hotfix { --c: #ffb547; } .c-dlc { --c: #b78cff; } .c-eventi { --c: #ff4d8d; }
+.c-multiplayer { --c: #3ee0b0; } .c-uscite { --c: #c8ff3d; } .c-server { --c: #ff5d5d; } .c-sviluppatori { --c: #7fa7ff; } .c-notizie { --c: #8d99a6; }
+.tag.cat::before { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--c); margin-right: 6px; vertical-align: 1px; }
+
+/* Library */
+.lib-head { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; }
+.lib-head .field { flex: 1; min-width: 200px; }
+.lib-head .field.sort { flex: 0 0 200px; }
+.games { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.gcard { text-align: left; border: 1px solid var(--line); background: var(--panel); border-radius: var(--radius); overflow: hidden; cursor: pointer; padding: 0; transition: transform .2s, border-color .2s; animation: rise .35s ease both; }
+.gcard:hover { transform: translateY(-3px); border-color: var(--line-2); }
+.gcard .img { aspect-ratio: 460/215; background: var(--panel-2) center/cover no-repeat; position: relative; }
+.gcard .info { padding: 10px 12px 12px; }
+.gcard h3 { margin: 0 0 4px; font: 600 14.5px/1.3 var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gcard .stats { display: flex; justify-content: space-between; font: 11.5px var(--mono); color: var(--dim); }
+.gcard .badge { position: absolute; top: 8px; right: 8px; z-index: 1; font: 600 11px var(--mono); padding: 3px 7px; border-radius: 6px; background: var(--accent); color: var(--accent-ink); }
+.gcard .badge.mon { left: 8px; right: auto; background: rgba(11,13,16,.8); color: var(--muted); border: 1px solid var(--line-2); }
+
+/* Status */
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.card { border: 1px solid var(--line); background: var(--panel); border-radius: var(--radius); padding: 16px; }
+.card h3 { margin: 0 0 12px; font: 700 13px var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 14px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-family: var(--mono); font-size: 13px; word-break: break-word; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 11px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
+td.m { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
+.ok-t { color: var(--accent); } .err-t { color: var(--err); } .warn-t { color: var(--warn); }
+
+/* Empty / loading */
+.empty { text-align: center; padding: 60px 20px; border: 1px dashed var(--line-2); border-radius: var(--radius); color: var(--muted); }
+.empty h3 { font: 700 18px var(--display); color: var(--text); margin: 0 0 8px; letter-spacing: .04em; }
+.empty p { max-width: 560px; margin: 0 auto 6px; }
+.empty code { font-family: var(--mono); background: var(--panel-2); padding: 1px 6px; border-radius: 5px; font-size: 13px; }
+.skel { height: 130px; border-radius: var(--radius); margin-bottom: 10px; background: linear-gradient(90deg, var(--panel) 0%, var(--panel-2) 50%, var(--panel) 100%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--accent); color: var(--accent-ink); padding: 10px 16px; border-radius: 10px; font-weight: 600; z-index: 50; box-shadow: 0 10px 30px rgba(0,0,0,.5); cursor: pointer; animation: rise .3s ease both; }
+footer { border-top: 1px solid var(--line); padding: 20px 0 30px; font: 12px var(--mono); color: var(--dim); }
+footer a { color: var(--muted); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+@media (max-width: 900px) {
+  .controls { grid-template-columns: 1fr 1fr; }
+  .controls .field.search { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 0 16px; }
+  .top-in { gap: 10px; padding: 12px 0; }
+  .brand h1 { font-size: 19px; }
+  .meta { width: 100%; }
+  .meta .pill.next { display: none; }
+  .controls { grid-template-columns: 1fr; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; margin-left: -16px; margin-right: -16px; padding: 0 16px 4px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .news { grid-template-columns: 1fr; gap: 10px; padding: 12px; }
+  .featured { grid-template-columns: 1fr; }
+  .result-count { width: 100%; margin-left: 0; }
+  .lib-head .field.sort { flex: 1 1 100%; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="top-in">
+      <a class="brand" href="#news" aria-label="Gaming Daily, home">
+        <div class="logo" aria-hidden="true">GD</div>
+        <div>
+          <h1>GAMING <span>DAILY</span></h1>
+          <p>Your daily gaming intelligence</p>
+        </div>
+      </a>
+      <div class="meta" id="meta">
+        <span class="pill"><span class="dot" id="statusDot"></span><span id="lastUpdate">Caricamento…</span></span>
+        <span class="pill new" id="newPill" hidden><b id="newCount">0</b> nuove</span>
+        <span class="pill next" id="nextUpdate"></span>
+        <a class="pill user" id="userLink" href="https://steamcommunity.com/profiles/76561199204355925/" target="_blank" rel="noopener">● 123edoa</a>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" data-view="news" aria-selected="true">Notizie<span class="c" id="cNews"></span></button>
+      <button class="tab" role="tab" data-view="library" aria-selected="false">La mia libreria<span class="c" id="cLib"></span></button>
+      <button class="tab" role="tab" data-view="status" aria-selected="false">Stato<span class="c" id="cStatus"></span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="alerts"></div>
+
+  <section class="view" id="view-news">
+    <div class="controls">
+      <div class="field search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Cerca notizie, giochi, fonti…" autocomplete="off" aria-label="Cerca notizie">
+      </div>
+      <div class="field"><select id="gameSel" aria-label="Filtra per gioco"><option value="">Tutti i giochi</option></select></div>
+      <div class="field"><select id="sortSel" aria-label="Ordinamento">
+        <option value="priority">Priorità: mia libreria</option>
+        <option value="recent">Più recenti</option>
+      </select></div>
+    </div>
+    <div class="chips" id="cats" role="group" aria-label="Filtra per categoria"></div>
+    <div class="toggles">
+      <button class="toggle" id="tLib" aria-pressed="false">★ Solo mia libreria</button>
+      <button class="toggle" id="tNew" aria-pressed="false">● Solo nuove</button>
+      <button class="toggle" id="tOff" aria-pressed="false">✓ Solo fonti ufficiali</button>
+      <button class="clear" id="clearF" hidden>Azzera filtri</button>
+      <span class="result-count" id="resCount"></span>
+    </div>
+
+    <div id="featuredWrap" hidden>
+      <div class="sh"><h2>In evidenza dalla tua libreria</h2><span class="sub">ultimi 3 giorni</span></div>
+      <div class="featured" id="featured"></div>
+    </div>
+    <div id="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+    <button class="more" id="more" hidden>Mostra altre notizie</button>
+  </section>
+
+  <section class="view" id="view-library" hidden>
+    <div id="libInfo"></div>
+    <div class="lib-head" id="libControls">
+      <div class="field">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="libQ" type="search" placeholder="Cerca nella libreria…" aria-label="Cerca nella libreria">
+      </div>
+      <div class="field sort"><select id="libSort" aria-label="Ordina libreria">
+        <option value="news">Con più notizie</option>
+        <option value="playtime">Più giocati</option>
+        <option value="recent">Giocati di recente</option>
+        <option value="name">Nome A–Z</option>
+      </select></div>
+    </div>
+    <div class="games" id="games"></div>
+  </section>
+
+  <section class="view" id="view-status" hidden>
+    <div id="statusBody"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    GAMING DAILY – 123edoa · Aggiornamento automatico ogni giorno alle 15:30 (Europe/Rome) · Notizie da Steam News e fonti ufficiali/giornalistiche: titoli e descrizioni sono estratti dalla fonte originale, linkata in ogni scheda.
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+  const TZ = 'Europe/Rome';
+  const PAGE = 30;
+  const CATS = {
+    patch: 'Patch e aggiornamenti', hotfix: 'Hotfix e bilanciamento', dlc: 'DLC e contenuti', eventi: 'Eventi e stagioni',
+    multiplayer: 'Multiplayer', uscite: 'Annunci e uscite', server: 'Server e manutenzione', sviluppatori: 'Novità dagli sviluppatori', notizie: 'Notizie',
+  };
+  const LIB_METHODS = {
+    'steam-api': 'Steam Web API', 'community-xml': 'profilo pubblico Steam', manual: 'lista manuale (config/library-manual.json)', cache: 'copia salvata dell’ultima lettura riuscita', none: 'non disponibile',
+  };
+
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeUrl = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('gd.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem('gd.' + k, JSON.stringify(v)); } catch {} },
+  };
+
+  const state = {
+    news: [], status: null, library: null, libSet: new Set(), newRun: null,
+    q: '', game: '', cat: '', onlyLib: false, onlyNew: false, onlyOff: false,
+    sort: store.get('sort', 'priority'), shown: PAGE, view: 'news',
+    libQ: '', libSort: store.get('libSort', 'news'),
+  };
+
+  // ---------- Date ----------
+  const fmtDate = new Intl.DateTimeFormat('it-IT', { timeZone: TZ, day: 'numeric', month: 'short', year: 'numeric' });
+  const fmtTime = new Intl.DateTimeFormat('it-IT', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
+  const fmtDay = new Intl.DateTimeFormat('it-IT', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' });
+  const dayKey = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
+  function relDay(d) {
+    const k = dayKey(d), today = dayKey(new Date()), y = dayKey(new Date(Date.now() - 864e5));
+    if (k === today) return 'Oggi';
+    if (k === y) return 'Ieri';
+    const s = fmtDay.format(d); return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  function when(iso) {
+    const d = new Date(iso); if (isNaN(d)) return '';
+    const diff = (Date.now() - d) / 6e4;
+    if (diff < 60 && diff >= 0) return `${Math.max(1, Math.round(diff))} min fa`;
+    if (diff < 60 * 24 && diff >= 0) return `${Math.round(diff / 60)} h fa`;
+    return `${fmtDate.format(d)}, ${fmtTime.format(d)}`;
+  }
+  function lastUpdateLabel(iso) {
+    const d = new Date(iso);
+    const k = dayKey(d);
+    const pre = k === dayKey(new Date()) ? 'oggi' : k === dayKey(new Date(Date.now() - 864e5)) ? 'ieri' : fmtDate.format(d);
+    return `${pre} alle ${fmtTime.format(d)}`;
+  }
+  function nextRunLabel() {
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+    const mins = Number(p.hour) * 60 + Number(p.minute);
+    return mins < 15 * 60 + 30 ? 'Prossimo: oggi 15:30' : 'Prossimo: domani 15:30';
+  }
+
+  // ---------- Data ----------
+  async function getJson(path) {
+    const res = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+    return res.json();
+  }
+
+  async function load() {
+    const [news, status, library] = await Promise.allSettled([getJson('data/news.json'), getJson('data/status.json'), getJson('data/library.json')]);
+    if (news.status === 'rejected') {
+      state.loadError = location.protocol === 'file:'
+        ? 'Hai aperto il file direttamente dal disco: il browser blocca la lettura dei dati. Usa il sito pubblicato su GitHub Pages oppure avvia un server locale (npm run serve).'
+        : `Impossibile leggere i dati (${news.reason.message}).`;
+    } else state.loadError = null;
+    state.news = news.value?.items || [];
+    state.status = status.value || null;
+    state.library = library.value || null;
+    state.libSet = new Set((state.library?.games || []).map((g) => g.appid));
+    state.newRun = state.status?.lastSuccessRunId || null;
+    for (const n of state.news) {
+      n._lib = !!n.inLibrary || (n.appid && state.libSet.has(n.appid));
+      n._new = !!state.newRun && n.runId === state.newRun;
+      n._t = new Date(n.publishedAt).getTime() || 0;
+      n._s = `${n.title} ${n.game} ${n.summary} ${n.source} ${CATS[n.category] || ''}`.toLowerCase();
+    }
+  }
+
+  // ---------- Header / alerts ----------
+  function renderHeader() {
+    const s = state.status, last = s?.lastRun;
+    const dot = $('#statusDot');
+    dot.className = 'dot ' + (!last ? '' : !last.ok ? 'err' : last.partial ? 'warn' : 'ok');
+    $('#lastUpdate').textContent = s?.lastSuccessAt ? `Aggiornato ${lastUpdateLabel(s.lastSuccessAt)}` : 'Nessun aggiornamento ancora';
+    const nNew = state.news.filter((n) => n._new).length;
+    $('#newPill').hidden = !nNew;
+    $('#newCount').textContent = nNew;
+    $('#nextUpdate').textContent = nextRunLabel();
+    $('#cNews').textContent = state.news.length || '';
+    $('#cLib').textContent = state.library?.games?.length || '';
+    $('#cStatus').textContent = last && (!last.ok || last.partial) ? '!' : '';
+    if (state.library?.profileUrl) $('#userLink').href = state.library.profileUrl;
+  }
+
+  function renderAlerts() {
+    const out = [];
+    const last = state.status?.lastRun;
+    const dismissed = store.get('dismissed', '');
+    if (state.loadError) out.push(`<div class="alert err"><div><b>Errore di caricamento.</b> ${esc(state.loadError)}</div></div>`);
+    if (last && !last.ok) {
+      out.push(`<div class="alert err"><div><b>L’ultimo aggiornamento (${esc(lastUpdateLabel(last.finishedAt))}) non è riuscito.</b> Sono mostrate le notizie della raccolta precedente. <button class="lnk" data-goto="status">Vedi dettagli</button></div></div>`);
+    } else if (last && last.partial && dismissed !== last.runId) {
+      const failed = (last.sources || []).filter((x) => !x.ok).map((x) => x.name);
+      out.push(`<div class="alert warn"><div><b>Aggiornamento parziale:</b> ${failed.length} fonti non raggiungibili (${esc(failed.slice(0, 4).join(', '))}${failed.length > 4 ? '…' : ''}). Le altre sono state lette regolarmente. <button class="lnk" data-goto="status">Dettagli</button></div><button class="x" data-dismiss="${esc(last.runId)}" aria-label="Chiudi">×</button></div>`);
+    }
+    if (last && last.ok) {
+      const ageH = (Date.now() - new Date(state.status.lastSuccessAt)) / 36e5;
+      if (ageH > 26) out.push(`<div class="alert warn"><div><b>Dati non aggiornati da ${Math.floor(ageH / 24)} giorni.</b> Controlla che il workflow GitHub Actions sia attivo (scheda Actions del repository).</div></div>`);
+    }
+    $('#alerts').innerHTML = out.join('');
+  }
+
+  // ---------- News ----------
+  function filtered() {
+    const q = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let list = state.news.filter((n) =>
+      (!state.game || n.game === state.game) &&
+      (!state.cat || n.category === state.cat) &&
+      (!state.onlyLib || n._lib) &&
+      (!state.onlyNew || n._new) &&
+      (!state.onlyOff || n.sourceType === 'official') &&
+      q.every((w) => n._s.includes(w)));
+    return list.sort((a, b) => b._t - a._t);
+  }
+
+  function priorityOrder(list) {
+    // Per ogni giorno: prima i giochi della libreria, poi le fonti ufficiali, poi il resto (ognuno in ordine cronologico).
+    const score = (n) => (n._lib ? 2 : 0) + (n.sourceType === 'official' ? 1 : 0);
+    return list.sort((a, b) => {
+      const da = dayKey(new Date(a._t)), db = dayKey(new Date(b._t));
+      if (da !== db) return b._t - a._t;
+      return score(b) - score(a) || b._t - a._t;
+    });
+  }
+
+  function img(n, cls) {
+    const url = safeUrl(n.image);
+    const fallback = n.appid ? `https://cdn.akamai.steamstatic.com/steam/apps/${n.appid}/header.jpg` : '';
+    const initials = esc((n.game || '?').split(/\s+/).map((w) => w[0]).join('').slice(0, 3).toUpperCase());
+    return `<div class="${cls}" ${url ? `data-src="${esc(url)}"` : ''} ${fallback && fallback !== url ? `data-fb="${esc(fallback)}"` : ''}><div class="ph">${initials}</div></div>`;
+  }
+
+  function tags(n) {
+    return `<div class="tags">
+      <button class="game" data-game="${esc(n.game)}" title="Mostra solo ${esc(n.game)}">${esc(n.game)}</button>
+      <span class="tag cat c-${esc(n.category)}">${esc(CATS[n.category] || 'Notizie')}</span>
+      ${n._lib ? '<span class="tag lib">Libreria</span>' : ''}
+      ${n.sourceType === 'official' ? '<span class="tag off">Ufficiale</span>' : ''}
+      ${n._new ? '<span class="tag new">Nuova</span>' : ''}
+    </div>`;
+  }
+
+  function newsCard(n, i) {
+    const url = safeUrl(n.url);
+    return `<article class="news ${n._lib ? 'lib' : ''}" style="animation-delay:${Math.min(i, 10) * 25}ms">
+      <a class="thumb-a" href="${esc(url || '#')}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img(n, 'thumb')}</a>
+      <div>
+        ${tags(n)}
+        <h3><a href="${esc(url || '#')}" target="_blank" rel="noopener">${esc(n.title)}</a></h3>
+        ${n.summary ? `<p>${esc(n.summary)}</p>` : ''}
+        <div class="src"><span>${esc(when(n.publishedAt))}</span><span>Fonte: ${esc(n.source)}</span>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Leggi alla fonte ↗</a>` : ''}</div>
+      </div>
+    </article>`;
+  }
+
+  function featCard(n) {
+    const url = safeUrl(n.url);
+    return `<a class="feat" href="${esc(url || '#')}" target="_blank" rel="noopener">
+      ${img(n, 'img')}
+      <div class="body">
+        <div class="tags"><span class="game">${esc(n.game)}</span><span class="tag cat c-${esc(n.category)}">${esc(CATS[n.category] || 'Notizie')}</span>${n._new ? '<span class="tag new">Nuova</span>' : ''}</div>
+        <h3>${esc(n.title)}</h3>
+        <div class="foot">${esc(when(n.publishedAt))} · ${esc(n.source)}</div>
+      </div>
+    </a>`;
+  }
+
+  function renderFilters() {
+    const counts = {};
+    for (const n of state.news) counts[n.category] = (counts[n.category] || 0) + 1;
+    $('#cats').innerHTML = `<button class="chip" data-cat="" aria-pressed="${!state.cat}">Tutte<span class="n">${state.news.length}</span></button>` +
+      Object.entries(CATS).filter(([k]) => counts[k]).map(([k, v]) => `<button class="chip" data-cat="${k}" aria-pressed="${state.cat === k}">${esc(v)}<span class="n">${counts[k]}</span></button>`).join('');
+
+    const games = {};
+    for (const n of state.news) games[n.game] = games[n.game] || { n: 0, lib: n._lib }, games[n.game].n++;
+    const sorted = Object.entries(games).sort((a, b) => (b[1].lib - a[1].lib) || a[0].localeCompare(b[0]));
+    const opt = ([g, v]) => `<option value="${esc(g)}" ${state.game === g ? 'selected' : ''}>${esc(g)} (${v.n})</option>`;
+    const lib = sorted.filter(([, v]) => v.lib), other = sorted.filter(([, v]) => !v.lib);
+    $('#gameSel').innerHTML = '<option value="">Tutti i giochi</option>' +
+      (lib.length ? `<optgroup label="La mia libreria">${lib.map(opt).join('')}</optgroup>` : '') +
+      (other.length ? `<optgroup label="Altri giochi">${other.map(opt).join('')}</optgroup>` : '');
+    if (state.game && !games[state.game]) $('#gameSel').insertAdjacentHTML('beforeend', `<option value="${esc(state.game)}" selected>${esc(state.game)} (0)</option>`);
+    $('#sortSel').value = state.sort;
+  }
+
+  function renderNews() {
+    const anyFilter = state.q || state.game || state.cat || state.onlyLib || state.onlyNew || state.onlyOff;
+    $('#clearF').hidden = !anyFilter;
+    $('#tLib').setAttribute('aria-pressed', state.onlyLib);
+    $('#tNew').setAttribute('aria-pressed', state.onlyNew);
+    $('#tOff').setAttribute('aria-pressed', state.onlyOff);
+    $$('#cats .chip').forEach((c) => c.setAttribute('aria-pressed', c.dataset.cat === state.cat));
+
+    // In evidenza: libreria, ultimi 3 giorni, solo senza filtri attivi
+    const feat = anyFilter ? [] : state.news.filter((n) => n._lib && Date.now() - n._t < 3 * 864e5)
+      .sort((a, b) => (b.sourceType === 'official') - (a.sourceType === 'official') || b._t - a._t).slice(0, 4);
+    $('#featuredWrap').hidden = !feat.length;
+    $('#featured').innerHTML = feat.map(featCard).join('');
+    const featIds = new Set(feat.map((n) => n.id));
+
+    let list = filtered().filter((n) => !featIds.has(n.id));
+    if (state.sort === 'priority') list = priorityOrder(list);
+    $('#resCount').textContent = anyFilter ? `${list.length} risultati` : `${state.news.length} notizie nello storico`;
+
+    const el = $('#list');
+    if (!state.news.length) {
+      el.innerHTML = emptyState();
+      $('#more').hidden = true;
+      return;
+    }
+    if (!list.length) {
+      el.innerHTML = `<div class="empty"><h3>Nessuna notizia trovata</h3><p>Prova a cambiare i filtri o la ricerca.</p><p><button class="clear" data-clear>Azzera filtri</button></p></div>`;
+      $('#more').hidden = true;
+      return;
+    }
+    const page = list.slice(0, state.shown);
+    let html = '', cur = '', i = 0;
+    for (const n of page) {
+      const d = relDay(new Date(n._t));
+      if (d !== cur) {
+        if (cur) html += '</div>';
+        const dayCount = list.filter((x) => relDay(new Date(x._t)) === d).length;
+        html += `<div class="day"><div class="sh"><h2>${esc(d)}</h2><span class="sub">${dayCount} notizie</span></div>`;
+        cur = d;
+      }
+      html += newsCard(n, i++);
+    }
+    el.innerHTML = html + '</div>';
+    $('#more').hidden = list.length <= state.shown;
+    $('#more').textContent = `Mostra altre notizie (${list.length - state.shown})`;
+    loadImages();
+  }
+
+  function emptyState() {
+    if (state.loadError) return `<div class="empty"><h3>Dati non disponibili</h3><p>${esc(state.loadError)}</p></div>`;
+    if (!state.status?.lastRun) return `<div class="empty"><h3>La prima raccolta non è ancora stata eseguita</h3>
+      <p>Le notizie compariranno qui dopo il primo aggiornamento automatico (ogni giorno alle 15:30).</p>
+      <p>Per avviarlo subito: repository GitHub → <code>Actions</code> → <code>Gaming Daily – aggiornamento</code> → <code>Run workflow</code>.</p></div>`;
+    return `<div class="empty"><h3>Nessuna notizia nello storico</h3><p>L’ultima raccolta non ha trovato notizie recenti. Vedi la scheda <button class="lnk clear" data-goto="status">Stato</button>.</p></div>`;
+  }
+
+  // Immagini: caricamento pigro con fallback (copertina Steam → segnaposto)
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { io.unobserve(e.target); setBg(e.target); }
+  }, { rootMargin: '300px' }) : null;
+  function setBg(el, useFb) {
+    const src = useFb ? el.dataset.fb : el.dataset.src;
+    if (!src) { if (!useFb && el.dataset.fb) setBg(el, true); return; }
+    const im = new Image();
+    im.referrerPolicy = 'no-referrer';
+    im.onload = () => { if (im.naturalWidth > 1) { el.style.backgroundImage = `url("${src.replace(/"/g, '%22')}")`; const ph = el.querySelector('.ph'); if (ph) ph.remove(); } else if (!useFb && el.dataset.fb) setBg(el, true); };
+    im.onerror = () => { if (!useFb && el.dataset.fb) setBg(el, true); };
+    im.src = src;
+  }
+  function loadImages() {
+    for (const el of $$('[data-src]:not([data-l]), [data-fb]:not([data-l])')) { el.dataset.l = 1; io ? io.observe(el) : setBg(el); }
+  }
+
+  // ---------- Library ----------
+  function renderLibrary() {
+    const lib = state.library;
+    const games = lib?.games || [];
+    const method = lib?.method || 'none';
+    const counts = {};
+    const week = Date.now() - 7 * 864e5;
+    for (const n of state.news) if (n.appid && n._t > week) counts[n.appid] = (counts[n.appid] || 0) + 1;
+    const monitored = new Set(lib?.monitored || []);
+
+    let info = '';
+    if (!games.length) {
+      info = `<div class="empty"><h3>Libreria Steam non ancora disponibile</h3>
+        <p>Il sito funziona comunque: mostra le notizie dei giochi più famosi e delle fonti generali.</p>
+        <p>Per personalizzare con i tuoi giochi, scegli una di queste opzioni (dettagli nel README):</p>
+        <p>1) aggiungi il secret <code>STEAM_API_KEY</code> al repository <b>e</b> rendi pubblici i “Dettagli di gioco” del profilo Steam;<br>
+        2) oppure elenca i tuoi giochi in <code>config/library-manual.json</code>.</p></div>`;
+    } else {
+      info = `<div class="alert ${method === 'steam-api' || method === 'community-xml' ? 'info' : 'warn'}"><div><b>${games.length} giochi</b> letti tramite ${esc(LIB_METHODS[method] || method)}${lib.updatedAt ? `, ${esc(lastUpdateLabel(lib.updatedAt))}` : ''}. Ogni giorno vengono controllati gli aggiornamenti dei <b>${monitored.size}</b> giochi più giocati o giocati di recente (etichetta “monitorato”); le notizie degli altri giochi della libreria vengono comunque riconosciute nelle fonti generali.</div></div>`;
+    }
+    $('#libInfo').innerHTML = info;
+    $('#libControls').hidden = !games.length;
+    $('#libSort').value = state.libSort;
+
+    const q = state.libQ.trim().toLowerCase();
+    let list = games.filter((g) => !q || g.name.toLowerCase().includes(q));
+    const by = {
+      news: (a, b) => (counts[b.appid] || 0) - (counts[a.appid] || 0) || b.playtimeMinutes - a.playtimeMinutes,
+      playtime: (a, b) => b.playtimeMinutes - a.playtimeMinutes,
+      recent: (a, b) => new Date(b.lastPlayed || 0) - new Date(a.lastPlayed || 0),
+      name: (a, b) => a.name.localeCompare(b.name),
+    };
+    list.sort(by[state.libSort] || by.news);
+    const shown = list.slice(0, 300);
+    $('#games').innerHTML = shown.map((g, i) => {
+      const h = g.playtimeMinutes ? `${Math.round(g.playtimeMinutes / 60).toLocaleString('it-IT')} h` : '—';
+      const c = counts[g.appid] || 0;
+      return `<button class="gcard" data-game="${esc(g.name)}" style="animation-delay:${Math.min(i, 12) * 20}ms" title="Mostra le notizie di ${esc(g.name)}">
+        <div class="img" data-src="${esc(safeUrl(g.image) || '')}">${c ? `<span class="badge">${c} news</span>` : ''}${monitored.has(g.appid) ? '<span class="badge mon">monitorato</span>' : ''}<div class="ph">${esc(g.name.slice(0, 2).toUpperCase())}</div></div>
+        <div class="info"><h3>${esc(g.name)}</h3><div class="stats"><span>${h}</span><span>${g.lastPlayed ? 'ultima volta ' + esc(fmtDate.format(new Date(g.lastPlayed))) : ''}</span></div></div>
+      </button>`;
+    }).join('') + (list.length > shown.length ? `<p class="sub" style="grid-column:1/-1;color:var(--dim);font:12px var(--mono)">Mostrati ${shown.length} di ${list.length}: usa la ricerca per trovare gli altri.</p>` : '');
+    loadImages();
+  }
+
+  // ---------- Status ----------
+  function renderStatus() {
+    const s = state.status, last = s?.lastRun;
+    if (!last) {
+      $('#statusBody').innerHTML = `<div class="empty"><h3>Nessuna esecuzione registrata</h3><p>Dopo la prima esecuzione del workflow qui compariranno l’esito, le fonti lette e gli eventuali errori.</p></div>`;
+      return;
+    }
+    const res = !last.ok ? '<span class="err-t">Fallito</span>' : last.partial ? '<span class="warn-t">Riuscito, con fonti non disponibili</span>' : '<span class="ok-t">Riuscito</span>';
+    const srcRows = (last.sources || []).map((x) => `<tr><td>${esc(x.name)}</td><td class="m ${x.ok ? 'ok-t' : 'err-t'}">${x.ok ? 'OK' : 'ERRORE'}</td><td class="m">${x.items}</td><td>${esc(x.error || x.detail || '')}</td></tr>`).join('');
+    const errs = (last.errors || []).map((e) => `<tr><td class="m ${e.severity === 'error' ? 'err-t' : e.severity === 'warning' ? 'warn-t' : ''}">${esc(e.severity)}</td><td>${esc(e.scope)}</td><td>${esc(e.message)}</td></tr>`).join('');
+    const runs = (s.runs || []).map((r) => `<tr><td class="m">${esc(fmtDate.format(new Date(r.finishedAt)))} ${esc(fmtTime.format(new Date(r.finishedAt)))}</td><td class="m ${r.ok ? (r.partial ? 'warn-t' : 'ok-t') : 'err-t'}">${r.ok ? (r.partial ? 'parziale' : 'ok') : 'fallito'}</td><td class="m">+${r.newCount}</td><td class="m">${r.totalCount}</td><td class="m">${esc(r.trigger)}</td></tr>`).join('');
+    $('#statusBody').innerHTML = `
+      <div class="grid2" style="margin-bottom:14px">
+        <div class="card"><h3>Ultima esecuzione</h3><dl class="kv">
+          <dt>Esito</dt><dd>${res}</dd>
+          <dt>Quando</dt><dd>${esc(lastUpdateLabel(last.finishedAt))} (${esc(last.durationSec)} s)</dd>
+          <dt>Nuove notizie</dt><dd>${last.newCount}</dd>
+          <dt>Nello storico</dt><dd>${last.totalCount}</dd>
+          <dt>Libreria</dt><dd>${esc(LIB_METHODS[last.libraryMethod] || last.libraryMethod)} · ${last.libraryCount} giochi</dd>
+          <dt>Avvio</dt><dd>${esc(last.trigger)}</dd>
+          <dt>Pianificazione</dt><dd>ogni giorno alle ${esc(s.dailyRunTime || '15:30')} (${esc(s.timezone || TZ)})</dd>
+        </dl></div>
+        <div class="card"><h3>Avvisi ed errori</h3>${errs ? `<table><thead><tr><th>Livello</th><th>Ambito</th><th>Dettaglio</th></tr></thead><tbody>${errs}</tbody></table>` : '<p class="ok-t" style="margin:0">Nessun errore.</p>'}</div>
+      </div>
+      <div class="card" style="margin-bottom:14px"><h3>Fonti</h3><div style="overflow-x:auto"><table><thead><tr><th>Fonte</th><th>Stato</th><th>Notizie</th><th>Note</th></tr></thead><tbody>${srcRows}</tbody></table></div></div>
+      <div class="card"><h3>Storico esecuzioni</h3><div style="overflow-x:auto"><table><thead><tr><th>Data</th><th>Esito</th><th>Nuove</th><th>Totale</th><th>Avvio</th></tr></thead><tbody>${runs}</tbody></table></div></div>`;
+  }
+
+  // ---------- Navigation & events ----------
+  function show(view) {
+    state.view = view;
+    $$('.tab').forEach((t) => t.setAttribute('aria-selected', t.dataset.view === view));
+    $$('.view').forEach((v) => (v.hidden = v.id !== `view-${view}`));
+    if (location.hash.slice(1) !== view) history.replaceState(null, '', `#${view}`);
+    if (view === 'library') renderLibrary();
+    if (view === 'status') renderStatus();
+    window.scrollTo({ top: 0 });
+  }
+  function filterGame(g) {
+    state.game = g; state.shown = PAGE;
+    renderFilters(); renderNews(); show('news');
+  }
+  function clearFilters() {
+    Object.assign(state, { q: '', game: '', cat: '', onlyLib: false, onlyNew: false, onlyOff: false, shown: PAGE });
+    $('#q').value = '';
+    renderFilters(); renderNews();
+  }
+
+  let qTimer;
+  $('#q').addEventListener('input', (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; state.shown = PAGE; renderNews(); }, 150); });
+  $('#gameSel').addEventListener('change', (e) => { state.game = e.target.value; state.shown = PAGE; renderNews(); });
+  $('#sortSel').addEventListener('change', (e) => { state.sort = e.target.value; store.set('sort', state.sort); renderNews(); });
+  $('#tLib').addEventListener('click', () => { state.onlyLib = !state.onlyLib; state.shown = PAGE; renderNews(); });
+  $('#tNew').addEventListener('click', () => { state.onlyNew = !state.onlyNew; state.shown = PAGE; renderNews(); });
+  $('#tOff').addEventListener('click', () => { state.onlyOff = !state.onlyOff; state.shown = PAGE; renderNews(); });
+  $('#clearF').addEventListener('click', clearFilters);
+  $('#more').addEventListener('click', () => { state.shown += PAGE; renderNews(); });
+  $('#libQ').addEventListener('input', (e) => { state.libQ = e.target.value; renderLibrary(); });
+  $('#libSort').addEventListener('change', (e) => { state.libSort = e.target.value; store.set('libSort', state.libSort); renderLibrary(); });
+  $$('.tab').forEach((t) => t.addEventListener('click', () => show(t.dataset.view)));
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-cat],[data-game],[data-goto],[data-dismiss],[data-clear]');
+    if (!t) return;
+    if (t.dataset.cat !== undefined && t.classList.contains('chip')) { state.cat = t.dataset.cat; state.shown = PAGE; renderNews(); }
+    else if (t.dataset.game !== undefined) { e.preventDefault(); filterGame(t.dataset.game); }
+    else if (t.dataset.goto) show(t.dataset.goto);
+    else if (t.dataset.dismiss) { store.set('dismissed', t.dataset.dismiss); renderAlerts(); }
+    else if (t.dataset.clear !== undefined) clearFilters();
+  });
+  window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (['news', 'library', 'status'].includes(v) && v !== state.view) show(v); });
+
+  function renderAll() {
+    renderHeader(); renderAlerts(); renderFilters(); renderNews();
+    if (state.view === 'library') renderLibrary();
+    if (state.view === 'status') renderStatus();
+  }
+
+  // Se la pagina resta aperta, controlla ogni 10 minuti se è arrivato un nuovo aggiornamento.
+  async function poll() {
+    if (document.hidden) return;
+    try {
+      const s = await getJson('data/status.json');
+      if (s?.lastRun?.runId && s.lastRun.runId !== state.status?.lastRun?.runId) {
+        await load(); renderAll();
+        const n = state.news.filter((x) => x._new).length;
+        const t = document.createElement('div');
+        t.className = 'toast'; t.textContent = `Nuovo aggiornamento: ${n} notizie nuove`;
+        t.onclick = () => { t.remove(); state.onlyNew = true; show('news'); renderNews(); };
+        document.body.appendChild(t); setTimeout(() => t.remove(), 8000);
+      } else renderHeader();
+    } catch {}
+  }
+
+  (async () => {
+    await load();
+    renderAll();
+    const v = location.hash.slice(1);
+    if (['library', 'status'].includes(v)) show(v);
+    setInterval(poll, 10 * 6e4);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) poll(); });
+  })();
+})();
+</script>
+</body>
+</html>

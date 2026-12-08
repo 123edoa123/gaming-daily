@@ -1,0 +1,4 @@
+{
+  "_info": "Usato SOLO se la libreria Steam non è leggibile (profilo privato o STEAM_API_KEY mancante). Aggiungi i tuoi giochi: appid = numero nell'URL dello store Steam (es. store.steampowered.com/app/730 -> 730).",
+  "games": []
+}

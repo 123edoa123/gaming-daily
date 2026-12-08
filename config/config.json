@@ -1,0 +1,65 @@
+{
+  "steamId": "76561199204355925",
+  "steamVanity": "edobig3",
+  "displayName": "123edoa",
+  "timezone": "Europe/Rome",
+  "dailyRunTime": "15:30",
+
+  "limits": {
+    "maxLibraryGames": 40,
+    "steamNewsPerGame": 8,
+    "lookbackDays": 10,
+    "maxRssItemsPerSource": 40,
+    "maxUnmatchedPerSource": 4,
+    "historyDays": 120,
+    "maxHistoryItems": 3000,
+    "requestTimeoutMs": 15000,
+    "concurrency": 6
+  },
+
+  "pinnedAppIds": [],
+
+  "famousGames": [
+    { "appid": 730, "name": "Counter-Strike 2", "aliases": ["CS2", "Counter-Strike"] },
+    { "appid": 570, "name": "Dota 2", "aliases": [] },
+    { "appid": 578080, "name": "PUBG: Battlegrounds", "aliases": ["PUBG"] },
+    { "appid": 1172470, "name": "Apex Legends", "aliases": [] },
+    { "appid": 252490, "name": "Rust", "aliases": [] },
+    { "appid": 271590, "name": "Grand Theft Auto V", "aliases": ["GTA V", "GTA 5", "GTA Online"] },
+    { "appid": 1086940, "name": "Baldur's Gate 3", "aliases": ["Baldurs Gate 3"] },
+    { "appid": 2767030, "name": "Marvel Rivals", "aliases": [] },
+    { "appid": 553850, "name": "HELLDIVERS 2", "aliases": ["Helldivers 2"] },
+    { "appid": 1245620, "name": "ELDEN RING", "aliases": ["Elden Ring", "Nightreign"] },
+    { "appid": 1091500, "name": "Cyberpunk 2077", "aliases": [] },
+    { "appid": 1085660, "name": "Destiny 2", "aliases": [] },
+    { "appid": 359550, "name": "Rainbow Six Siege", "aliases": ["Rainbow Six", "R6 Siege"] },
+    { "appid": 2694490, "name": "Path of Exile 2", "aliases": [] },
+    { "appid": 440, "name": "Team Fortress 2", "aliases": ["TF2"] },
+    { "appid": 230410, "name": "Warframe", "aliases": [] },
+    { "appid": 2246340, "name": "Monster Hunter Wilds", "aliases": [] },
+    { "appid": 1938090, "name": "Call of Duty", "aliases": ["Warzone", "Black Ops"] },
+    { "appid": 0, "name": "Fortnite", "aliases": [] },
+    { "appid": 0, "name": "League of Legends", "aliases": ["LoL"] },
+    { "appid": 0, "name": "Valorant", "aliases": [] },
+    { "appid": 0, "name": "Minecraft", "aliases": [] },
+    { "appid": 0, "name": "Roblox", "aliases": [] },
+    { "appid": 0, "name": "EA Sports FC", "aliases": ["EA FC", "FC 25", "FC 26"] },
+    { "appid": 0, "name": "GTA VI", "aliases": ["GTA 6", "Grand Theft Auto VI"] },
+    { "appid": 0, "name": "Genshin Impact", "aliases": [] },
+    { "appid": 0, "name": "World of Warcraft", "aliases": ["WoW"] },
+    { "appid": 0, "name": "Overwatch 2", "aliases": ["Overwatch"] },
+    { "appid": 0, "name": "Nintendo Switch 2", "aliases": ["Switch 2"] }
+  ],
+
+  "rssSources": [
+    { "name": "PlayStation Blog", "url": "https://blog.playstation.com/feed/", "type": "official" },
+    { "name": "Xbox Wire", "url": "https://news.xbox.com/en-us/feed/", "type": "official" },
+    { "name": "Steam Blog", "url": "https://store.steampowered.com/feeds/news/app/593110/", "type": "official" },
+    { "name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "type": "press" },
+    { "name": "Eurogamer", "url": "https://www.eurogamer.net/feed", "type": "press" },
+    { "name": "Rock Paper Shotgun", "url": "https://www.rockpapershotgun.com/feed", "type": "press" },
+    { "name": "VGC", "url": "https://www.videogameschronicle.com/feed/", "type": "press" },
+    { "name": "GameSpot", "url": "https://www.gamespot.com/feeds/news/", "type": "press" },
+    { "name": "Multiplayer.it", "url": "https://multiplayer.it/feed/rss/homepage/", "type": "press" }
+  ]
+}
