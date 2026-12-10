@@ -2,29 +2,29 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-08T21:56:49.040Z",
-    "startedAt": "2026-12-08T21:56:49.040Z",
-    "finishedAt": "2026-12-08T21:56:52.120Z",
-    "durationSec": 3.1,
+    "runId": "2026-12-10T05:12:31.060Z",
+    "startedAt": "2026-12-10T05:12:31.061Z",
+    "finishedAt": "2026-12-10T05:12:34.018Z",
+    "durationSec": 3,
     "ok": true,
-    "partial": true,
-    "newCount": 179,
-    "totalCount": 179,
+    "partial": false,
+    "newCount": 64,
+    "totalCount": 243,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
-    "trigger": "workflow_dispatch",
+    "trigger": "schedule",
     "sources": [
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 114,
+        "items": 135,
         "detail": "55/55 giochi letti",
         "error": null
       },
       {
         "name": "PlayStation Blog",
         "ok": true,
-        "items": 8,
+        "items": 7,
         "error": null
       },
       {
@@ -35,9 +35,9 @@
       },
       {
         "name": "Steam Blog",
-        "ok": false,
+        "ok": true,
         "items": 0,
-        "error": "Entity expansion limit exceeded: 1205 > 1000"
+        "error": null
       },
       {
         "name": "PC Gamer",
@@ -48,41 +48,35 @@
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 12,
+        "items": 14,
         "error": null
       },
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 4,
+        "items": 5,
         "error": null
       },
       {
         "name": "VGC",
         "ok": true,
-        "items": 7,
+        "items": 4,
         "error": null
       },
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 12,
+        "items": 11,
         "error": null
       },
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 10,
+        "items": 9,
         "error": null
       }
     ],
-    "errors": [
-      {
-        "scope": "Steam Blog",
-        "message": "Entity expansion limit exceeded: 1205 > 1000",
-        "severity": "warning"
-      }
-    ],
+    "errors": [],
     "libraryAttempts": [
       {
         "method": "steam-api",
@@ -90,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-08T21:56:52.120Z",
-  "lastSuccessRunId": "2026-12-08T21:56:49.040Z",
+  "lastSuccessAt": "2026-12-10T05:12:34.018Z",
+  "lastSuccessRunId": "2026-12-10T05:12:31.060Z",
   "runs": [
+    {
+      "runId": "2026-12-10T05:12:31.060Z",
+      "startedAt": "2026-12-10T05:12:31.061Z",
+      "finishedAt": "2026-12-10T05:12:34.018Z",
+      "durationSec": 3,
+      "ok": true,
+      "partial": false,
+      "newCount": 64,
+      "totalCount": 243,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-08T21:56:49.040Z",
       "startedAt": "2026-12-08T21:56:49.040Z",
