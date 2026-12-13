@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-12T07:11:43.110Z",
-    "startedAt": "2026-12-12T07:11:43.111Z",
-    "finishedAt": "2026-12-12T07:11:46.500Z",
-    "durationSec": 3.4,
+    "runId": "2026-12-13T05:43:10.971Z",
+    "startedAt": "2026-12-13T05:43:10.972Z",
+    "finishedAt": "2026-12-13T05:43:14.585Z",
+    "durationSec": 3.6,
     "ok": true,
     "partial": false,
-    "newCount": 39,
-    "totalCount": 352,
+    "newCount": 20,
+    "totalCount": 372,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 145,
+        "items": 139,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -42,7 +42,7 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 4,
+        "items": 5,
         "error": null
       },
       {
@@ -54,7 +54,7 @@
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 6,
+        "items": 5,
         "error": null
       },
       {
@@ -72,7 +72,7 @@
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 6,
+        "items": 7,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-12T07:11:46.500Z",
-  "lastSuccessRunId": "2026-12-12T07:11:43.110Z",
+  "lastSuccessAt": "2026-12-13T05:43:14.585Z",
+  "lastSuccessRunId": "2026-12-13T05:43:10.971Z",
   "runs": [
+    {
+      "runId": "2026-12-13T05:43:10.971Z",
+      "startedAt": "2026-12-13T05:43:10.972Z",
+      "finishedAt": "2026-12-13T05:43:14.585Z",
+      "durationSec": 3.6,
+      "ok": true,
+      "partial": false,
+      "newCount": 20,
+      "totalCount": 372,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-12T07:11:43.110Z",
       "startedAt": "2026-12-12T07:11:43.111Z",
