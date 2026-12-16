@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-16T07:07:14.985Z",
-    "startedAt": "2026-12-16T07:07:14.986Z",
-    "finishedAt": "2026-12-16T07:07:19.241Z",
-    "durationSec": 4.3,
+    "runId": "2026-12-16T22:17:48.246Z",
+    "startedAt": "2026-12-16T22:17:48.248Z",
+    "finishedAt": "2026-12-16T22:17:51.915Z",
+    "durationSec": 3.7,
     "ok": true,
     "partial": false,
-    "newCount": 37,
-    "totalCount": 466,
+    "newCount": 25,
+    "totalCount": 491,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 127,
+        "items": 126,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -30,25 +30,25 @@
       {
         "name": "Xbox Wire",
         "ok": true,
-        "items": 4,
+        "items": 5,
         "error": null
       },
       {
         "name": "Steam Blog",
         "ok": true,
-        "items": 1,
+        "items": 2,
         "error": null
       },
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 6,
+        "items": 10,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 11,
+        "items": 10,
         "error": null
       },
       {
@@ -60,13 +60,13 @@
       {
         "name": "VGC",
         "ok": true,
-        "items": 4,
+        "items": 7,
         "error": null
       },
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 8,
+        "items": 7,
         "error": null
       },
       {
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-16T07:07:19.241Z",
-  "lastSuccessRunId": "2026-12-16T07:07:14.985Z",
+  "lastSuccessAt": "2026-12-16T22:17:51.915Z",
+  "lastSuccessRunId": "2026-12-16T22:17:48.246Z",
   "runs": [
+    {
+      "runId": "2026-12-16T22:17:48.246Z",
+      "startedAt": "2026-12-16T22:17:48.248Z",
+      "finishedAt": "2026-12-16T22:17:51.915Z",
+      "durationSec": 3.7,
+      "ok": true,
+      "partial": false,
+      "newCount": 25,
+      "totalCount": 491,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-16T07:07:14.985Z",
       "startedAt": "2026-12-16T07:07:14.986Z",
