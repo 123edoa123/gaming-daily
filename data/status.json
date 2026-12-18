@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-17T19:13:30.578Z",
-    "startedAt": "2026-12-17T19:13:30.579Z",
-    "finishedAt": "2026-12-17T19:13:35.190Z",
-    "durationSec": 4.6,
+    "runId": "2026-12-18T19:12:04.882Z",
+    "startedAt": "2026-12-18T19:12:04.883Z",
+    "finishedAt": "2026-12-18T19:12:08.705Z",
+    "durationSec": 3.8,
     "ok": true,
     "partial": false,
-    "newCount": 44,
-    "totalCount": 535,
+    "newCount": 37,
+    "totalCount": 572,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
     "trigger": "schedule",
@@ -17,20 +17,20 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 133,
+        "items": 129,
         "detail": "55/55 giochi letti",
         "error": null
       },
       {
         "name": "PlayStation Blog",
         "ok": true,
-        "items": 4,
+        "items": 5,
         "error": null
       },
       {
         "name": "Xbox Wire",
         "ok": true,
-        "items": 6,
+        "items": 5,
         "error": null
       },
       {
@@ -42,19 +42,19 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 9,
+        "items": 10,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 10,
+        "items": 9,
         "error": null
       },
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 5,
+        "items": 6,
         "error": null
       },
       {
@@ -66,13 +66,13 @@
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 10,
+        "items": 8,
         "error": null
       },
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 5,
+        "items": 4,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-17T19:13:35.190Z",
-  "lastSuccessRunId": "2026-12-17T19:13:30.578Z",
+  "lastSuccessAt": "2026-12-18T19:12:08.705Z",
+  "lastSuccessRunId": "2026-12-18T19:12:04.882Z",
   "runs": [
+    {
+      "runId": "2026-12-18T19:12:04.882Z",
+      "startedAt": "2026-12-18T19:12:04.883Z",
+      "finishedAt": "2026-12-18T19:12:08.705Z",
+      "durationSec": 3.8,
+      "ok": true,
+      "partial": false,
+      "newCount": 37,
+      "totalCount": 572,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-17T19:13:30.578Z",
       "startedAt": "2026-12-17T19:13:30.579Z",
