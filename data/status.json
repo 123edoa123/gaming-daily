@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-19T18:41:47.270Z",
-    "startedAt": "2026-12-19T18:41:47.271Z",
-    "finishedAt": "2026-12-19T18:41:50.374Z",
-    "durationSec": 3.1,
+    "runId": "2026-12-20T18:44:11.917Z",
+    "startedAt": "2026-12-20T18:44:11.918Z",
+    "finishedAt": "2026-12-20T18:44:14.836Z",
+    "durationSec": 2.9,
     "ok": true,
     "partial": false,
-    "newCount": 18,
-    "totalCount": 590,
+    "newCount": 3,
+    "totalCount": 593,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 124,
+        "items": 106,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -42,19 +42,19 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 8,
+        "items": 6,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 8,
+        "items": 6,
         "error": null
       },
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 6,
+        "items": 5,
         "error": null
       },
       {
@@ -72,7 +72,7 @@
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 7,
+        "items": 3,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-19T18:41:50.374Z",
-  "lastSuccessRunId": "2026-12-19T18:41:47.270Z",
+  "lastSuccessAt": "2026-12-20T18:44:14.836Z",
+  "lastSuccessRunId": "2026-12-20T18:44:11.917Z",
   "runs": [
+    {
+      "runId": "2026-12-20T18:44:11.917Z",
+      "startedAt": "2026-12-20T18:44:11.918Z",
+      "finishedAt": "2026-12-20T18:44:14.836Z",
+      "durationSec": 2.9,
+      "ok": true,
+      "partial": false,
+      "newCount": 3,
+      "totalCount": 593,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-19T18:41:47.270Z",
       "startedAt": "2026-12-19T18:41:47.271Z",
