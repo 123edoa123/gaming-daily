@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-20T18:44:11.917Z",
-    "startedAt": "2026-12-20T18:44:11.918Z",
-    "finishedAt": "2026-12-20T18:44:14.836Z",
-    "durationSec": 2.9,
+    "runId": "2026-12-21T22:11:33.357Z",
+    "startedAt": "2026-12-21T22:11:33.358Z",
+    "finishedAt": "2026-12-21T22:11:36.746Z",
+    "durationSec": 3.4,
     "ok": true,
     "partial": false,
-    "newCount": 3,
-    "totalCount": 593,
+    "newCount": 25,
+    "totalCount": 618,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 106,
+        "items": 92,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -42,13 +42,13 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 6,
+        "items": 4,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 6,
+        "items": 5,
         "error": null
       },
       {
@@ -60,13 +60,13 @@
       {
         "name": "VGC",
         "ok": true,
-        "items": 4,
+        "items": 2,
         "error": null
       },
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 9,
+        "items": 8,
         "error": null
       },
       {
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-20T18:44:14.836Z",
-  "lastSuccessRunId": "2026-12-20T18:44:11.917Z",
+  "lastSuccessAt": "2026-12-21T22:11:36.746Z",
+  "lastSuccessRunId": "2026-12-21T22:11:33.357Z",
   "runs": [
+    {
+      "runId": "2026-12-21T22:11:33.357Z",
+      "startedAt": "2026-12-21T22:11:33.358Z",
+      "finishedAt": "2026-12-21T22:11:36.746Z",
+      "durationSec": 3.4,
+      "ok": true,
+      "partial": false,
+      "newCount": 25,
+      "totalCount": 618,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-20T18:44:11.917Z",
       "startedAt": "2026-12-20T18:44:11.918Z",

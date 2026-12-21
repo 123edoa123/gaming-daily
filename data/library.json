@@ -1,12 +1,14 @@
 {
-  "updatedAt": "2026-12-20T18:44:11.917Z",
+  "updatedAt": "2026-12-21T22:11:33.357Z",
   "method": "steam-api",
   "profileUrl": "https://steamcommunity.com/profiles/76561199204355925/",
   "displayName": "123edoa",
   "monitored": [
+    244210,
+    4255580,
+    284160,
     359550,
     431960,
-    4255580,
     270880,
     1273400,
     2250040,
@@ -40,10 +42,8 @@
     1938090,
     1874880,
     227300,
-    244210,
     635260,
-    1144200,
-    1222670
+    1144200
   ],
   "games": [
     {
@@ -192,9 +192,9 @@
     {
       "appid": 244210,
       "name": "Assetto Corsa",
-      "playtimeMinutes": 3280,
-      "playtime2Weeks": 0,
-      "lastPlayed": "2026-06-22T09:55:07.000Z",
+      "playtimeMinutes": 3559,
+      "playtime2Weeks": 279,
+      "lastPlayed": "2026-12-21T21:07:54.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/244210/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/244210/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/244210/",
@@ -236,9 +236,9 @@
     {
       "appid": 284160,
       "name": "BeamNG.drive",
-      "playtimeMinutes": 586,
-      "playtime2Weeks": 0,
-      "lastPlayed": "2025-11-28T23:24:16.000Z",
+      "playtimeMinutes": 717,
+      "playtime2Weeks": 131,
+      "lastPlayed": "2026-12-20T23:08:03.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/284160/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/284160/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/284160/",
@@ -1470,7 +1470,7 @@
       "name": "Mouse X",
       "playtimeMinutes": 19,
       "playtime2Weeks": 1,
-      "lastPlayed": "2026-12-08T21:15:13.000Z",
+      "lastPlayed": "2026-12-21T15:36:59.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/4255580/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/4255580/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/4255580/",
