@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-21T22:11:33.357Z",
-    "startedAt": "2026-12-21T22:11:33.358Z",
-    "finishedAt": "2026-12-21T22:11:36.746Z",
-    "durationSec": 3.4,
+    "runId": "2026-12-22T20:30:06.400Z",
+    "startedAt": "2026-12-22T20:30:06.402Z",
+    "finishedAt": "2026-12-22T20:30:10.510Z",
+    "durationSec": 4.1,
     "ok": true,
     "partial": false,
-    "newCount": 25,
-    "totalCount": 618,
+    "newCount": 27,
+    "totalCount": 645,
     "libraryMethod": "steam-api",
     "libraryCount": 131,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 92,
+        "items": 100,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -42,31 +42,31 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 4,
+        "items": 5,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 5,
+        "items": 6,
         "error": null
       },
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 5,
+        "items": 4,
         "error": null
       },
       {
         "name": "VGC",
         "ok": true,
-        "items": 2,
+        "items": 1,
         "error": null
       },
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 8,
+        "items": 7,
         "error": null
       },
       {
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-21T22:11:36.746Z",
-  "lastSuccessRunId": "2026-12-21T22:11:33.357Z",
+  "lastSuccessAt": "2026-12-22T20:30:10.510Z",
+  "lastSuccessRunId": "2026-12-22T20:30:06.400Z",
   "runs": [
+    {
+      "runId": "2026-12-22T20:30:06.400Z",
+      "startedAt": "2026-12-22T20:30:06.402Z",
+      "finishedAt": "2026-12-22T20:30:10.510Z",
+      "durationSec": 4.1,
+      "ok": true,
+      "partial": false,
+      "newCount": 27,
+      "totalCount": 645,
+      "libraryMethod": "steam-api",
+      "libraryCount": 131,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-21T22:11:33.357Z",
       "startedAt": "2026-12-21T22:11:33.358Z",
