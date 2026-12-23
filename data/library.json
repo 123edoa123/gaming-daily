@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T20:30:06.400Z",
+  "updatedAt": "2026-12-23T20:07:10.823Z",
   "method": "steam-api",
   "profileUrl": "https://steamcommunity.com/profiles/76561199204355925/",
   "displayName": "123edoa",
   "monitored": [
-    244210,
     4255580,
+    244210,
     284160,
     359550,
     431960,
@@ -1378,6 +1378,17 @@
       "source": "steam-api"
     },
     {
+      "appid": 3595230,
+      "name": "Call of Duty®: Modern Warfare® II",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3595230/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/3595230/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/3595230/",
+      "source": "steam-api"
+    },
+    {
       "appid": 3619020,
       "name": "Afterconflict Demo",
       "playtimeMinutes": 14,
@@ -1470,7 +1481,7 @@
       "name": "Mouse X",
       "playtimeMinutes": 19,
       "playtime2Weeks": 1,
-      "lastPlayed": "2026-12-21T15:36:59.000Z",
+      "lastPlayed": "2026-12-22T23:13:44.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/4255580/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/4255580/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/4255580/",
