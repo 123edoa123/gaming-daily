@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-23T20:07:10.823Z",
-    "startedAt": "2026-12-23T20:07:10.824Z",
-    "finishedAt": "2026-12-23T20:07:14.508Z",
-    "durationSec": 3.7,
+    "runId": "2026-12-24T20:10:54.115Z",
+    "startedAt": "2026-12-24T20:10:54.116Z",
+    "finishedAt": "2026-12-24T20:10:57.529Z",
+    "durationSec": 3.4,
     "ok": true,
     "partial": false,
-    "newCount": 20,
-    "totalCount": 665,
+    "newCount": 16,
+    "totalCount": 681,
     "libraryMethod": "steam-api",
     "libraryCount": 132,
     "trigger": "schedule",
@@ -48,7 +48,7 @@
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 7,
+        "items": 9,
         "error": null
       },
       {
@@ -72,7 +72,7 @@
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 6,
+        "items": 10,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-23T20:07:14.508Z",
-  "lastSuccessRunId": "2026-12-23T20:07:10.823Z",
+  "lastSuccessAt": "2026-12-24T20:10:57.529Z",
+  "lastSuccessRunId": "2026-12-24T20:10:54.115Z",
   "runs": [
+    {
+      "runId": "2026-12-24T20:10:54.115Z",
+      "startedAt": "2026-12-24T20:10:54.116Z",
+      "finishedAt": "2026-12-24T20:10:57.529Z",
+      "durationSec": 3.4,
+      "ok": true,
+      "partial": false,
+      "newCount": 16,
+      "totalCount": 681,
+      "libraryMethod": "steam-api",
+      "libraryCount": 132,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-23T20:07:10.823Z",
       "startedAt": "2026-12-23T20:07:10.824Z",
