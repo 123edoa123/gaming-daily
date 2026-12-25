@@ -10,6 +10,7 @@ import { readJson, writeJson, mergeNews } from './lib/store.mjs';
 import { fetchLibrary, pickLibraryGames, fetchSteamNews } from './lib/steam.mjs';
 import { fetchRssSource, buildGameMatcher } from './lib/rss.mjs';
 import { mapLimit } from './lib/util.mjs';
+import { runDeals } from './deals.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -143,6 +144,13 @@ export async function run({ rootDir = ROOT, fetchImpl = globalThis.fetch, now = 
     lastSuccessRunId: summary.ok ? runId : prevStatus.lastSuccessRunId || null,
     runs: [summary, ...(prevStatus.runs || [])].slice(0, 30),
   });
+
+  // 5) Offerte Steam: un errore qui non deve mai rompere la raccolta delle notizie
+  try {
+    await runDeals({ rootDir, fetchImpl, now, env, log, cfg });
+  } catch (err) {
+    log(`Offerte Steam: errore imprevisto (${err.message})`);
+  }
 
   log(`Fatto: ${added.length} nuove notizie, ${newsItems.length} nello storico${summary.partial ? ' (con fonti non disponibili)' : ''}`);
   return summary;

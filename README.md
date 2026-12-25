@@ -15,6 +15,7 @@ L'ho costruito perché ero stanco di saltare tra Steam, i blog degli sviluppator
 - **Ha filtri e ricerca:** per gioco, per categoria, solo la mia libreria, solo le notizie nuove, solo le fonti ufficiali.
 - **Non duplica e non dimentica:** se una notizia arriva da più fonti la tengo una volta sola, e lo storico resta per 120 giorni.
 - **Segnala i problemi:** se una fonte non risponde lo vedo subito nella scheda *Stato*.
+- **Ha una pagina Offerte Steam:** solo i giochi in sconto, con filtri per sconto e prezzo, ordinamento, scadenza dell'offerta e l'indicazione di quelli che ho già.
 - **Funziona ovunque:** PC, tablet e smartphone, in dark mode.
 
 ## 🛠️ Come l'ho fatto
@@ -32,6 +33,8 @@ Tutto è gratuito e non serve nessun server.
 ```
 index.html              → la dashboard
 scripts/collect.mjs     → raccoglie e organizza le notizie
+scripts/deals.mjs       → raccoglie le offerte di Steam
+offerte.html          → pagina delle offerte Steam
 scripts/lib/            → Steam, RSS, categorie, storico
 config/config.json      → fonti, giochi seguiti, impostazioni
 data/                   → notizie, libreria e stato (aggiornati ogni giorno)
