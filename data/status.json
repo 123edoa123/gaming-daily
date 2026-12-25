@@ -2,22 +2,22 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-24T20:10:54.115Z",
-    "startedAt": "2026-12-24T20:10:54.116Z",
-    "finishedAt": "2026-12-24T20:10:57.529Z",
-    "durationSec": 3.4,
+    "runId": "2026-12-25T20:02:48.461Z",
+    "startedAt": "2026-12-25T20:02:48.463Z",
+    "finishedAt": "2026-12-25T20:02:54.889Z",
+    "durationSec": 6.4,
     "ok": true,
     "partial": false,
-    "newCount": 16,
-    "totalCount": 681,
+    "newCount": 9,
+    "totalCount": 690,
     "libraryMethod": "steam-api",
-    "libraryCount": 132,
+    "libraryCount": 144,
     "trigger": "schedule",
     "sources": [
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 102,
+        "items": 94,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -54,7 +54,7 @@
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 3,
+        "items": 2,
         "error": null
       },
       {
@@ -72,7 +72,7 @@
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 10,
+        "items": 9,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-24T20:10:57.529Z",
-  "lastSuccessRunId": "2026-12-24T20:10:54.115Z",
+  "lastSuccessAt": "2026-12-25T20:02:54.889Z",
+  "lastSuccessRunId": "2026-12-25T20:02:48.461Z",
   "runs": [
+    {
+      "runId": "2026-12-25T20:02:48.461Z",
+      "startedAt": "2026-12-25T20:02:48.463Z",
+      "finishedAt": "2026-12-25T20:02:54.889Z",
+      "durationSec": 6.4,
+      "ok": true,
+      "partial": false,
+      "newCount": 9,
+      "totalCount": 690,
+      "libraryMethod": "steam-api",
+      "libraryCount": 144,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-24T20:10:54.115Z",
       "startedAt": "2026-12-24T20:10:54.116Z",

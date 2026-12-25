@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-24T20:10:54.115Z",
+  "updatedAt": "2026-12-25T20:02:48.461Z",
   "method": "steam-api",
   "profileUrl": "https://steamcommunity.com/profiles/76561199204355925/",
   "displayName": "123edoa",
   "monitored": [
+    2406770,
     4255580,
     244210,
     284160,
@@ -42,10 +43,53 @@
     1938090,
     1874880,
     227300,
-    635260,
-    1144200
+    635260
   ],
   "games": [
+    {
+      "appid": 220,
+      "name": "Half-Life 2",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/220/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/220/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/220/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 240,
+      "name": "Counter-Strike: Source",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/240/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/240/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/240/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 320,
+      "name": "Half-Life 2: Deathmatch",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/320/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/320/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/320/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 360,
+      "name": "Half-Life Deathmatch: Source",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/360/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/360/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/360/",
+      "source": "steam-api"
+    },
     {
       "appid": 730,
       "name": "Counter-Strike 2",
@@ -88,6 +132,17 @@
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/107410/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/107410/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/107410/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 201810,
+      "name": "Wolfenstein: The New Order",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/201810/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/201810/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/201810/",
       "source": "steam-api"
     },
     {
@@ -201,6 +256,17 @@
       "source": "steam-api"
     },
     {
+      "appid": 254700,
+      "name": "Resident Evil 4 (2005)",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/254700/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/254700/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/254700/",
+      "source": "steam-api"
+    },
+    {
       "appid": 262410,
       "name": "World of Guns: Gun Disassembly",
       "playtimeMinutes": 23,
@@ -242,6 +308,17 @@
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/284160/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/284160/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/284160/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 286690,
+      "name": "Metro 2033 Redux",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/286690/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/286690/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/286690/",
       "source": "steam-api"
     },
     {
@@ -308,6 +385,17 @@
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/371660/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/371660/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/371660/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 377160,
+      "name": "Fallout 4",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/377160/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/377160/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/377160/",
       "source": "steam-api"
     },
     {
@@ -421,6 +509,17 @@
       "source": "steam-api"
     },
     {
+      "appid": 612880,
+      "name": "Wolfenstein II: The New Colossus",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/612880/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/612880/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/612880/",
+      "source": "steam-api"
+    },
+    {
       "appid": 622650,
       "name": "Bendy and the Ink Machine",
       "playtimeMinutes": 9,
@@ -462,6 +561,17 @@
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/635850/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/635850/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/635850/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 641990,
+      "name": "The Escapists 2",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/641990/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/641990/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/641990/",
       "source": "steam-api"
     },
     {
@@ -792,6 +902,17 @@
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/1237970/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/1237970/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/1237970/",
+      "source": "steam-api"
+    },
+    {
+      "appid": 1238820,
+      "name": "Battlefield 3™",
+      "playtimeMinutes": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1238820/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/1238820/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/1238820/",
       "source": "steam-api"
     },
     {
@@ -1158,6 +1279,17 @@
       "source": "steam-api"
     },
     {
+      "appid": 2406770,
+      "name": "Bodycam",
+      "playtimeMinutes": 1,
+      "playtime2Weeks": 1,
+      "lastPlayed": "2026-12-25T19:43:06.000Z",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/header.jpg",
+      "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/library_600x900.jpg",
+      "storeUrl": "https://store.steampowered.com/app/2406770/",
+      "source": "steam-api"
+    },
+    {
       "appid": 2475460,
       "name": "SOS OPS!",
       "playtimeMinutes": 152,
@@ -1481,7 +1613,7 @@
       "name": "Mouse X",
       "playtimeMinutes": 19,
       "playtime2Weeks": 1,
-      "lastPlayed": "2026-12-22T23:13:44.000Z",
+      "lastPlayed": "2026-12-25T16:45:27.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/4255580/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/4255580/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/4255580/",
