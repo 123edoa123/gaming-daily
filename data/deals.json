@@ -1,7 +1,3112 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-25T20:55:18.720Z",
   "country": "it",
-  "count": 0,
-  "items": [],
-  "lastRun": null
+  "count": 184,
+  "items": [
+    {
+      "appid": 1307580,
+      "name": "TOEM: A Photo Adventure",
+      "discountPercent": 90,
+      "originalPrice": 1899,
+      "finalPrice": 189,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1307580/header.jpg",
+      "url": "https://store.steampowered.com/app/1307580/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 433340,
+      "name": "Slime Rancher",
+      "discountPercent": 90,
+      "originalPrice": 1899,
+      "finalPrice": 189,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/433340/header.jpg",
+      "url": "https://store.steampowered.com/app/433340/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1328840,
+      "name": "Lost in Play",
+      "discountPercent": 85,
+      "originalPrice": 1425,
+      "finalPrice": 213,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1328840/header.jpg",
+      "url": "https://store.steampowered.com/app/1328840/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 620,
+      "name": "Portal 2",
+      "discountPercent": 80,
+      "originalPrice": 969,
+      "finalPrice": 193,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg",
+      "url": "https://store.steampowered.com/app/620/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 400,
+      "name": "Portal",
+      "discountPercent": 80,
+      "originalPrice": 969,
+      "finalPrice": 193,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/400/header.jpg",
+      "url": "https://store.steampowered.com/app/400/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 611760,
+      "name": "Don't Escape: 4 Days to Survive",
+      "discountPercent": 80,
+      "originalPrice": 1479,
+      "finalPrice": 295,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/611760/header.jpg",
+      "url": "https://store.steampowered.com/app/611760/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 930910,
+      "name": "STEINS;GATE: Linear Bounded Phenogram",
+      "discountPercent": 75,
+      "originalPrice": 5999,
+      "finalPrice": 0,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/930910/header.jpg",
+      "url": "https://store.steampowered.com/app/930910/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 264200,
+      "name": "One Finger Death Punch",
+      "discountPercent": 75,
+      "originalPrice": 499,
+      "finalPrice": 124,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/264200/header.jpg",
+      "url": "https://store.steampowered.com/app/264200/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1361320,
+      "name": "The Room 4: Old Sins",
+      "discountPercent": 75,
+      "originalPrice": 849,
+      "finalPrice": 212,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1361320/header.jpg",
+      "url": "https://store.steampowered.com/app/1361320/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2166050,
+      "name": "Moonleap",
+      "discountPercent": 75,
+      "originalPrice": 879,
+      "finalPrice": 219,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2166050/header.jpg",
+      "url": "https://store.steampowered.com/app/2166050/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1424330,
+      "name": "Wobbledogs",
+      "discountPercent": 75,
+      "originalPrice": 1999,
+      "finalPrice": 499,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1424330/header.jpg",
+      "url": "https://store.steampowered.com/app/1424330/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 546560,
+      "name": "Half-Life: Alyx",
+      "discountPercent": 75,
+      "originalPrice": 5799,
+      "finalPrice": 1449,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/546560/header.jpg",
+      "url": "https://store.steampowered.com/app/546560/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "discountPercent": 75,
+      "originalPrice": 5999,
+      "finalPrice": 1499,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "url": "https://store.steampowered.com/app/1174180/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": true
+    },
+    {
+      "appid": 1574270,
+      "name": "Sucker for Love: First Date",
+      "discountPercent": 70,
+      "originalPrice": 819,
+      "finalPrice": 245,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1574270/header.jpg",
+      "url": "https://store.steampowered.com/app/1574270/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1059990,
+      "name": "Trombone Champ",
+      "discountPercent": 70,
+      "originalPrice": 1249,
+      "finalPrice": 374,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1059990/header.jpg",
+      "url": "https://store.steampowered.com/app/1059990/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 265610,
+      "name": "Epic Battle Fantasy 4",
+      "discountPercent": 70,
+      "originalPrice": 1379,
+      "finalPrice": 413,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/265610/header.jpg",
+      "url": "https://store.steampowered.com/app/265610/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1067850,
+      "name": "Kindergarten 2",
+      "discountPercent": 70,
+      "originalPrice": 1479,
+      "finalPrice": 443,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1067850/header.jpg",
+      "url": "https://store.steampowered.com/app/1067850/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2291670,
+      "name": "Deep Rock Galactic - Supporter II Upgrade",
+      "discountPercent": 70,
+      "originalPrice": 1499,
+      "finalPrice": 449,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2291670/header.jpg",
+      "url": "https://store.steampowered.com/app/2291670/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1567800,
+      "name": "星空列车与白的旅行",
+      "discountPercent": 70,
+      "originalPrice": 1679,
+      "finalPrice": 503,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1567800/header.jpg",
+      "url": "https://store.steampowered.com/app/1567800/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1644940,
+      "name": "Loddlenaut",
+      "discountPercent": 70,
+      "originalPrice": 1999,
+      "finalPrice": 599,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1644940/header.jpg",
+      "url": "https://store.steampowered.com/app/1644940/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "discountPercent": 70,
+      "originalPrice": 5999,
+      "finalPrice": 1799,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1665190,
+      "name": "Monster Prom 3: Monster Roadtrip",
+      "discountPercent": 69,
+      "originalPrice": 1199,
+      "finalPrice": 371,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1665190/header.jpg",
+      "url": "https://store.steampowered.com/app/1665190/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3445580,
+      "name": "Ambidextro",
+      "discountPercent": 67,
+      "originalPrice": 1298,
+      "finalPrice": 479,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3445580/header.jpg",
+      "url": "https://store.steampowered.com/app/3445580/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2539960,
+      "name": "Orbo's Odyssey",
+      "discountPercent": 65,
+      "originalPrice": 499,
+      "finalPrice": 174,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2539960/header.jpg",
+      "url": "https://store.steampowered.com/app/2539960/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1927720,
+      "name": "Monument Valley",
+      "discountPercent": 65,
+      "originalPrice": 749,
+      "finalPrice": 262,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1927720/header.jpg",
+      "url": "https://store.steampowered.com/app/1927720/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 623080,
+      "name": "planetarian HD",
+      "discountPercent": 65,
+      "originalPrice": 999,
+      "finalPrice": 349,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/623080/header.jpg",
+      "url": "https://store.steampowered.com/app/623080/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 897220,
+      "name": "Summer Pockets",
+      "discountPercent": 65,
+      "originalPrice": 3799,
+      "finalPrice": 1329,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/897220/header.jpg",
+      "url": "https://store.steampowered.com/app/897220/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 324160,
+      "name": "CLANNAD",
+      "discountPercent": 65,
+      "originalPrice": 4399,
+      "finalPrice": 1539,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/324160/header.jpg",
+      "url": "https://store.steampowered.com/app/324160/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1969080,
+      "name": "A Building Full of Cats",
+      "discountPercent": 60,
+      "originalPrice": 295,
+      "finalPrice": 118,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1969080/header.jpg",
+      "url": "https://store.steampowered.com/app/1969080/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2159210,
+      "name": "Just a To the Moon Series Beach Episode",
+      "discountPercent": 60,
+      "originalPrice": 779,
+      "finalPrice": 311,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2159210/header.jpg",
+      "url": "https://store.steampowered.com/app/2159210/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 420530,
+      "name": "OneShot",
+      "discountPercent": 60,
+      "originalPrice": 975,
+      "finalPrice": 390,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/420530/header.jpg",
+      "url": "https://store.steampowered.com/app/420530/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1089980,
+      "name": "The Henry Stickmin Collection",
+      "discountPercent": 60,
+      "originalPrice": 1399,
+      "finalPrice": 559,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1089980/header.jpg",
+      "url": "https://store.steampowered.com/app/1089980/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1230140,
+      "name": "ATRI -My Dear Moments-",
+      "discountPercent": 60,
+      "originalPrice": 1763,
+      "finalPrice": 705,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1230140/header.jpg",
+      "url": "https://store.steampowered.com/app/1230140/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1740300,
+      "name": "Smushi Come Home",
+      "discountPercent": 60,
+      "originalPrice": 1999,
+      "finalPrice": 799,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1740300/header.jpg",
+      "url": "https://store.steampowered.com/app/1740300/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "discountPercent": 60,
+      "originalPrice": 6999,
+      "finalPrice": 2799,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+      "url": "https://store.steampowered.com/app/4080220/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 2429050,
+      "name": "Fretless - The Wrath of Riffson",
+      "discountPercent": 59,
+      "originalPrice": 2298,
+      "finalPrice": 976,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2429050/header.jpg",
+      "url": "https://store.steampowered.com/app/2429050/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1040200,
+      "name": "Crime Scene Cleaner",
+      "discountPercent": 59,
+      "originalPrice": 4949,
+      "finalPrice": 2099,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1040200/header.jpg",
+      "url": "https://store.steampowered.com/app/1040200/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1340130,
+      "name": "Aokana - Four Rhythms Across the Blue - EXTRA1",
+      "discountPercent": 58,
+      "originalPrice": 1649,
+      "finalPrice": 692,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1340130/header.jpg",
+      "url": "https://store.steampowered.com/app/1340130/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1422650,
+      "name": "Chicken Hill",
+      "discountPercent": 55,
+      "originalPrice": 299,
+      "finalPrice": 134,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1422650/header.jpg",
+      "url": "https://store.steampowered.com/app/1422650/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3862670,
+      "name": "Shelldiver",
+      "discountPercent": 55,
+      "originalPrice": 499,
+      "finalPrice": 224,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3862670/header.jpg",
+      "url": "https://store.steampowered.com/app/3862670/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3309750,
+      "name": "As Long As You're Here",
+      "discountPercent": 55,
+      "originalPrice": 975,
+      "finalPrice": 438,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3309750/header.jpg",
+      "url": "https://store.steampowered.com/app/3309750/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1747050,
+      "name": "Sam & Max: Beyond Time and Space",
+      "discountPercent": 55,
+      "originalPrice": 2049,
+      "finalPrice": 922,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1747050/header.jpg",
+      "url": "https://store.steampowered.com/app/1747050/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1999520,
+      "name": "CATO: Buttered Cat",
+      "discountPercent": 53,
+      "originalPrice": 1079,
+      "finalPrice": 507,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1999520/header.jpg",
+      "url": "https://store.steampowered.com/app/1999520/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2608040,
+      "name": "Travellin Cats in China",
+      "discountPercent": 51,
+      "originalPrice": 99,
+      "finalPrice": 49,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2608040/header.jpg",
+      "url": "https://store.steampowered.com/app/2608040/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1725640,
+      "name": "Sudocats",
+      "discountPercent": 50,
+      "originalPrice": 195,
+      "finalPrice": 97,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1725640/header.jpg",
+      "url": "https://store.steampowered.com/app/1725640/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1817000,
+      "name": "Zodiacats",
+      "discountPercent": 50,
+      "originalPrice": 195,
+      "finalPrice": 97,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1817000/header.jpg",
+      "url": "https://store.steampowered.com/app/1817000/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3793580,
+      "name": "MAHOUTEQ!",
+      "discountPercent": 50,
+      "originalPrice": 199,
+      "finalPrice": 99,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3793580/header.jpg",
+      "url": "https://store.steampowered.com/app/3793580/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 397740,
+      "name": "Hylics",
+      "discountPercent": 50,
+      "originalPrice": 299,
+      "finalPrice": 149,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/397740/header.jpg",
+      "url": "https://store.steampowered.com/app/397740/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1407420,
+      "name": "Milo and the Magpies",
+      "discountPercent": 50,
+      "originalPrice": 299,
+      "finalPrice": 149,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1407420/header.jpg",
+      "url": "https://store.steampowered.com/app/1407420/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2070550,
+      "name": "A Castle Full of Cats",
+      "discountPercent": 50,
+      "originalPrice": 390,
+      "finalPrice": 195,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2070550/header.jpg",
+      "url": "https://store.steampowered.com/app/2070550/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3247500,
+      "name": "シューターズ レディ！",
+      "discountPercent": 50,
+      "originalPrice": 499,
+      "finalPrice": 249,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3247500/header.jpg",
+      "url": "https://store.steampowered.com/app/3247500/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2088840,
+      "name": "Picayune Dreams",
+      "discountPercent": 50,
+      "originalPrice": 499,
+      "finalPrice": 249,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2088840/header.jpg",
+      "url": "https://store.steampowered.com/app/2088840/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2719060,
+      "name": "Mirage Feathers",
+      "discountPercent": 50,
+      "originalPrice": 499,
+      "finalPrice": 249,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2719060/header.jpg",
+      "url": "https://store.steampowered.com/app/2719060/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1171320,
+      "name": "Frog Detective 3: Corruzione a Cowboy Canyon",
+      "discountPercent": 50,
+      "originalPrice": 499,
+      "finalPrice": 249,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1171320/header.jpg",
+      "url": "https://store.steampowered.com/app/1171320/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2124380,
+      "name": "Super Lesbian Animal RPG",
+      "discountPercent": 50,
+      "originalPrice": 1249,
+      "finalPrice": 624,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2124380/header.jpg",
+      "url": "https://store.steampowered.com/app/2124380/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2912430,
+      "name": "Platypus Reclayed",
+      "discountPercent": 50,
+      "originalPrice": 1479,
+      "finalPrice": 739,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2912430/header.jpg",
+      "url": "https://store.steampowered.com/app/2912430/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1405500,
+      "name": "Angel at Dusk",
+      "discountPercent": 50,
+      "originalPrice": 1479,
+      "finalPrice": 739,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1405500/header.jpg",
+      "url": "https://store.steampowered.com/app/1405500/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2231450,
+      "name": "Pizza Tower",
+      "discountPercent": 50,
+      "originalPrice": 1950,
+      "finalPrice": 975,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2231450/header.jpg",
+      "url": "https://store.steampowered.com/app/2231450/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1586800,
+      "name": "Lil Gator Game",
+      "discountPercent": 50,
+      "originalPrice": 1950,
+      "finalPrice": 975,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1586800/header.jpg",
+      "url": "https://store.steampowered.com/app/1586800/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1033420,
+      "name": "9-nine-:Episode 2",
+      "discountPercent": 50,
+      "originalPrice": 1950,
+      "finalPrice": 975,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1033420/header.jpg",
+      "url": "https://store.steampowered.com/app/1033420/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1931770,
+      "name": "Chants of Sennaar",
+      "discountPercent": 50,
+      "originalPrice": 1999,
+      "finalPrice": 999,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1931770/header.jpg",
+      "url": "https://store.steampowered.com/app/1931770/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2840190,
+      "name": "Great God Grove",
+      "discountPercent": 50,
+      "originalPrice": 1999,
+      "finalPrice": 999,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2840190/header.jpg",
+      "url": "https://store.steampowered.com/app/2840190/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1564790,
+      "name": "Submachine: Legacy",
+      "discountPercent": 50,
+      "originalPrice": 2099,
+      "finalPrice": 1049,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1564790/header.jpg",
+      "url": "https://store.steampowered.com/app/1564790/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 432350,
+      "name": "Epic Battle Fantasy 5",
+      "discountPercent": 50,
+      "originalPrice": 2139,
+      "finalPrice": 1069,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/432350/header.jpg",
+      "url": "https://store.steampowered.com/app/432350/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "discountPercent": 50,
+      "originalPrice": 2999,
+      "finalPrice": 1499,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "url": "https://store.steampowered.com/app/3240220/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1353230,
+      "name": "Bomb Rush Cyberfunk",
+      "discountPercent": 50,
+      "originalPrice": 3999,
+      "finalPrice": 1999,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1353230/header.jpg",
+      "url": "https://store.steampowered.com/app/1353230/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2052410,
+      "name": "WITCH ON THE HOLY NIGHT",
+      "discountPercent": 50,
+      "originalPrice": 4649,
+      "finalPrice": 2324,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2052410/header.jpg",
+      "url": "https://store.steampowered.com/app/2052410/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "discountPercent": 50,
+      "originalPrice": 5999,
+      "finalPrice": 2999,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "url": "https://store.steampowered.com/app/814380/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1144400,
+      "name": "Senren＊Banka",
+      "discountPercent": 49,
+      "originalPrice": 2999,
+      "finalPrice": 1529,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1144400/header.jpg",
+      "url": "https://store.steampowered.com/app/1144400/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1584090,
+      "name": "东方夜雀食堂 - Touhou Mystia's Izakaya",
+      "discountPercent": 48,
+      "originalPrice": 552,
+      "finalPrice": 287,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1584090/header.jpg",
+      "url": "https://store.steampowered.com/app/1584090/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1895350,
+      "name": "I Wani Hug that Gator!",
+      "discountPercent": 47,
+      "originalPrice": 1479,
+      "finalPrice": 783,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1895350/header.jpg",
+      "url": "https://store.steampowered.com/app/1895350/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2291850,
+      "name": "Underground Blossom",
+      "discountPercent": 45,
+      "originalPrice": 499,
+      "finalPrice": 274,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2291850/header.jpg",
+      "url": "https://store.steampowered.com/app/2291850/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1055540,
+      "name": "A Short Hike",
+      "discountPercent": 45,
+      "originalPrice": 659,
+      "finalPrice": 362,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1055540/header.jpg",
+      "url": "https://store.steampowered.com/app/1055540/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3636770,
+      "name": "Servant of the Lake",
+      "discountPercent": 45,
+      "originalPrice": 799,
+      "finalPrice": 439,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3636770/header.jpg",
+      "url": "https://store.steampowered.com/app/3636770/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2262610,
+      "name": "Endless Monday: Dreams and Deadlines",
+      "discountPercent": 45,
+      "originalPrice": 975,
+      "finalPrice": 536,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2262610/header.jpg",
+      "url": "https://store.steampowered.com/app/2262610/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2458530,
+      "name": "魔女的夜宴",
+      "discountPercent": 43,
+      "originalPrice": 3399,
+      "finalPrice": 1937,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2458530/header.jpg",
+      "url": "https://store.steampowered.com/app/2458530/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2206340,
+      "name": "Aokana - Four Rhythms Across the Blue - EXTRA2",
+      "discountPercent": 42,
+      "originalPrice": 2450,
+      "finalPrice": 1421,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2206340/header.jpg",
+      "url": "https://store.steampowered.com/app/2206340/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1161870,
+      "name": "Epiphyllum in Love",
+      "discountPercent": 41,
+      "originalPrice": 329,
+      "finalPrice": 194,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1161870/header.jpg",
+      "url": "https://store.steampowered.com/app/1161870/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5552760,
+      "name": "BlueTunes",
+      "discountPercent": 40,
+      "originalPrice": 189,
+      "finalPrice": 113,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552760/65d259f2cadaa091ea511d0c19c7e06e70e46fc1/header.jpg?t=1798222642",
+      "url": "https://store.steampowered.com/app/5552760/",
+      "endsAt": "2027-01-08T18:00:20.000Z",
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5665460,
+      "name": "Destroy The Datacenter",
+      "discountPercent": 40,
+      "originalPrice": 489,
+      "finalPrice": 293,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/48928fad17569aa4b9632c0f5a1321fa26efd942/header.jpg?t=1798215331",
+      "url": "https://store.steampowered.com/app/5665460/",
+      "endsAt": "2027-01-01T18:00:24.000Z",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1500740,
+      "name": "Snail Simulator",
+      "discountPercent": 40,
+      "originalPrice": 499,
+      "finalPrice": 299,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1500740/header.jpg",
+      "url": "https://store.steampowered.com/app/1500740/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2179170,
+      "name": "A Tower Full of Cats",
+      "discountPercent": 40,
+      "originalPrice": 589,
+      "finalPrice": 353,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2179170/header.jpg",
+      "url": "https://store.steampowered.com/app/2179170/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 578540,
+      "name": "Perfect Gold - Yuri Visual Novel",
+      "discountPercent": 40,
+      "originalPrice": 779,
+      "finalPrice": 467,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/578540/header.jpg",
+      "url": "https://store.steampowered.com/app/578540/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1408080,
+      "name": "Minigame Madness",
+      "discountPercent": 40,
+      "originalPrice": 999,
+      "finalPrice": 599,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1408080/dfe6723ae20a5a9a60fb48b92b269e4634e131d7/header_alt_assets_2.jpg?t=1798212129",
+      "url": "https://store.steampowered.com/app/1408080/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 3373660,
+      "name": "Look Outside",
+      "discountPercent": 40,
+      "originalPrice": 999,
+      "finalPrice": 599,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3373660/header.jpg",
+      "url": "https://store.steampowered.com/app/3373660/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2299900,
+      "name": "Felvidek",
+      "discountPercent": 40,
+      "originalPrice": 1000,
+      "finalPrice": 600,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2299900/header.jpg",
+      "url": "https://store.steampowered.com/app/2299900/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1018850,
+      "name": "Smile For Me",
+      "discountPercent": 40,
+      "originalPrice": 1299,
+      "finalPrice": 779,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1018850/header.jpg",
+      "url": "https://store.steampowered.com/app/1018850/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "discountPercent": 40,
+      "originalPrice": 1399,
+      "finalPrice": 839,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
+      "url": "https://store.steampowered.com/app/413150/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2207440,
+      "name": "LOK Digital",
+      "discountPercent": 40,
+      "originalPrice": 1479,
+      "finalPrice": 887,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2207440/header.jpg",
+      "url": "https://store.steampowered.com/app/2207440/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 858940,
+      "name": "Flowers -Le volume sur ete-",
+      "discountPercent": 40,
+      "originalPrice": 1679,
+      "finalPrice": 1007,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/858940/header.jpg",
+      "url": "https://store.steampowered.com/app/858940/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1361330,
+      "name": "Симулятор Бухания Online",
+      "discountPercent": 39,
+      "originalPrice": 99,
+      "finalPrice": 60,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361330/881ac8af9639560fd91f77ff4bd8ec9423a93f4d/header.jpg?t=1798196651",
+      "url": "https://store.steampowered.com/app/1361330/",
+      "endsAt": "2027-01-08T18:00:03.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1926210,
+      "name": "EZ2ON REBOOT : R - PRESTIGE PASS",
+      "discountPercent": 37,
+      "originalPrice": 3899,
+      "finalPrice": 2456,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1926210/header.jpg",
+      "url": "https://store.steampowered.com/app/1926210/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 668350,
+      "name": "Higurashi When They Cry Hou - Ch.6 Tsumihoroboshi",
+      "discountPercent": 35,
+      "originalPrice": 659,
+      "finalPrice": 428,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/668350/header.jpg",
+      "url": "https://store.steampowered.com/app/668350/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2393760,
+      "name": "Tall Trails",
+      "discountPercent": 35,
+      "originalPrice": 975,
+      "finalPrice": 633,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2393760/header.jpg",
+      "url": "https://store.steampowered.com/app/2393760/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3548580,
+      "name": "Chill with You : Lo-Fi Story",
+      "discountPercent": 35,
+      "originalPrice": 1179,
+      "finalPrice": 766,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3548580/header.jpg",
+      "url": "https://store.steampowered.com/app/3548580/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2871440,
+      "name": "Squeakross: Home Squeak Home",
+      "discountPercent": 35,
+      "originalPrice": 1499,
+      "finalPrice": 974,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2871440/header.jpg",
+      "url": "https://store.steampowered.com/app/2871440/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 667970,
+      "name": "VTOL VR",
+      "discountPercent": 35,
+      "originalPrice": 2599,
+      "finalPrice": 1689,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/667970/header.jpg",
+      "url": "https://store.steampowered.com/app/667970/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1086940,
+      "name": "Baldur's Gate 3",
+      "discountPercent": 35,
+      "originalPrice": 5999,
+      "finalPrice": 3899,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1245620,
+      "name": "ELDEN RING",
+      "discountPercent": 35,
+      "originalPrice": 5999,
+      "finalPrice": 3899,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "url": "https://store.steampowered.com/app/1245620/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1530140,
+      "name": "Aventura Copilului Albastru și Urât",
+      "discountPercent": 33,
+      "originalPrice": 159,
+      "finalPrice": 106,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1530140/header.jpg",
+      "url": "https://store.steampowered.com/app/1530140/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5669820,
+      "name": "ASHBOUND: The Ember Oath",
+      "discountPercent": 33,
+      "originalPrice": 289,
+      "finalPrice": 193,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669820/62167b74483dac1d780a676f9a24dddd775b7342/header.jpg?t=1798205380",
+      "url": "https://store.steampowered.com/app/5669820/",
+      "endsAt": "2027-01-08T18:00:39.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 3618030,
+      "name": "Flock Around",
+      "discountPercent": 31,
+      "originalPrice": 459,
+      "finalPrice": 316,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3618030/header.jpg",
+      "url": "https://store.steampowered.com/app/3618030/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5579120,
+      "name": "塔防兵工厂",
+      "discountPercent": 30,
+      "originalPrice": 270,
+      "finalPrice": 189,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579120/a4fe62ba438fcaacdf05ad08fcf07efa986699c8/header.jpg?t=1798215167",
+      "url": "https://store.steampowered.com/app/5579120/",
+      "endsAt": "2027-01-01T18:00:32.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1923790,
+      "name": "Linelith",
+      "discountPercent": 30,
+      "originalPrice": 299,
+      "finalPrice": 209,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1923790/header.jpg",
+      "url": "https://store.steampowered.com/app/1923790/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3376990,
+      "name": "Kabuto Park",
+      "discountPercent": 30,
+      "originalPrice": 499,
+      "finalPrice": 349,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3376990/header.jpg",
+      "url": "https://store.steampowered.com/app/3376990/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1540570,
+      "name": "Fractal Block World",
+      "discountPercent": 30,
+      "originalPrice": 689,
+      "finalPrice": 482,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1540570/header.jpg",
+      "url": "https://store.steampowered.com/app/1540570/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2721890,
+      "name": "Öoo",
+      "discountPercent": 30,
+      "originalPrice": 975,
+      "finalPrice": 682,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2721890/header.jpg",
+      "url": "https://store.steampowered.com/app/2721890/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2933200,
+      "name": "Tukoni: Custodi della Foresta",
+      "discountPercent": 30,
+      "originalPrice": 979,
+      "finalPrice": 685,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2933200/header.jpg",
+      "url": "https://store.steampowered.com/app/2933200/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1901370,
+      "name": "Ib",
+      "discountPercent": 30,
+      "originalPrice": 1079,
+      "finalPrice": 755,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1901370/header.jpg",
+      "url": "https://store.steampowered.com/app/1901370/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 790060,
+      "name": "The Void Rains Upon Her Heart",
+      "discountPercent": 30,
+      "originalPrice": 1199,
+      "finalPrice": 839,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/790060/header.jpg",
+      "url": "https://store.steampowered.com/app/790060/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2869860,
+      "name": "Monster Prom 4: Monster Con",
+      "discountPercent": 30,
+      "originalPrice": 1499,
+      "finalPrice": 1049,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2869860/header.jpg",
+      "url": "https://store.steampowered.com/app/2869860/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1260520,
+      "name": "Patrick's Parabox",
+      "discountPercent": 30,
+      "originalPrice": 1950,
+      "finalPrice": 1365,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1260520/header.jpg",
+      "url": "https://store.steampowered.com/app/1260520/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 431730,
+      "name": "Aseprite",
+      "discountPercent": 30,
+      "originalPrice": 2049,
+      "finalPrice": 1434,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/431730/header.jpg",
+      "url": "https://store.steampowered.com/app/431730/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3464370,
+      "name": "Sani Yang's Laboratory",
+      "discountPercent": 30,
+      "originalPrice": 2450,
+      "finalPrice": 1715,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3464370/header.jpg",
+      "url": "https://store.steampowered.com/app/3464370/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4435490,
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "discountPercent": 30,
+      "originalPrice": 6999,
+      "finalPrice": 4899,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
+      "url": "https://store.steampowered.com/app/4435490/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 4770630,
+      "name": "Shelf Preservation",
+      "discountPercent": 25,
+      "originalPrice": 389,
+      "finalPrice": 291,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/4bfbf5533bbaa3b4099dcda29444a991d4a5304e/header.jpg?t=1798218514",
+      "url": "https://store.steampowered.com/app/4770630/",
+      "endsAt": "2027-01-01T18:00:32.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 1794680,
+      "name": "Vampire Survivors",
+      "discountPercent": 25,
+      "originalPrice": 499,
+      "finalPrice": 374,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1794680/header.jpg",
+      "url": "https://store.steampowered.com/app/1794680/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4241920,
+      "name": "BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO",
+      "discountPercent": 25,
+      "originalPrice": 499,
+      "finalPrice": 374,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4241920/header.jpg",
+      "url": "https://store.steampowered.com/app/4241920/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1035990,
+      "name": "Dialtown: Phone Dating Sim",
+      "discountPercent": 25,
+      "originalPrice": 779,
+      "finalPrice": 584,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1035990/header.jpg",
+      "url": "https://store.steampowered.com/app/1035990/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3129900,
+      "name": "Murmurs of Fear - A whisper of loneliness",
+      "discountPercent": 25,
+      "originalPrice": 869,
+      "finalPrice": 651,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/7a7ce4d21c22e980ad2bb804ebb61e471c1f3af0/header.jpg?t=1798218104",
+      "url": "https://store.steampowered.com/app/3129900/",
+      "endsAt": "2027-01-08T18:00:31.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 3534790,
+      "name": "Mesmalie",
+      "discountPercent": 25,
+      "originalPrice": 899,
+      "finalPrice": 674,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3534790/header.jpg",
+      "url": "https://store.steampowered.com/app/3534790/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2629230,
+      "name": "The Adventures of Sir Kicksalot",
+      "discountPercent": 25,
+      "originalPrice": 975,
+      "finalPrice": 731,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2629230/header.jpg",
+      "url": "https://store.steampowered.com/app/2629230/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2701720,
+      "name": "Wagotabi: A Japanese Journey",
+      "discountPercent": 25,
+      "originalPrice": 999,
+      "finalPrice": 749,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2701720/header.jpg",
+      "url": "https://store.steampowered.com/app/2701720/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3510740,
+      "name": "Normal Golf Game",
+      "discountPercent": 25,
+      "originalPrice": 1025,
+      "finalPrice": 768,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3510740/header.jpg",
+      "url": "https://store.steampowered.com/app/3510740/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2684630,
+      "name": "Endacopia",
+      "discountPercent": 25,
+      "originalPrice": 1676,
+      "finalPrice": 1257,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2684630/header.jpg",
+      "url": "https://store.steampowered.com/app/2684630/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2572040,
+      "name": "Woodo",
+      "discountPercent": 25,
+      "originalPrice": 1699,
+      "finalPrice": 1274,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2572040/header.jpg",
+      "url": "https://store.steampowered.com/app/2572040/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2624670,
+      "name": "Find Matt's Cats",
+      "discountPercent": 25,
+      "originalPrice": 1699,
+      "finalPrice": 1274,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2624670/header.jpg",
+      "url": "https://store.steampowered.com/app/2624670/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "discountPercent": 25,
+      "originalPrice": 1950,
+      "finalPrice": 1462,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "url": "https://store.steampowered.com/app/1030300/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 774181,
+      "name": "Rhythm Doctor",
+      "discountPercent": 25,
+      "originalPrice": 1950,
+      "finalPrice": 1462,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/774181/header.jpg",
+      "url": "https://store.steampowered.com/app/774181/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2524850,
+      "name": "Denshattack!",
+      "discountPercent": 25,
+      "originalPrice": 1999,
+      "finalPrice": 1499,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2524850/header.jpg",
+      "url": "https://store.steampowered.com/app/2524850/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2406770,
+      "name": "Bodycam",
+      "discountPercent": 25,
+      "originalPrice": 3332,
+      "finalPrice": 2499,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "url": "https://store.steampowered.com/app/2406770/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": true
+    },
+    {
+      "appid": 2483190,
+      "name": "Forza Horizon 6",
+      "discountPercent": 25,
+      "originalPrice": 6999,
+      "finalPrice": 5249,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
+      "url": "https://store.steampowered.com/app/2483190/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 4659620,
+      "name": "Touhou Koumakyou: un Classico Modernizzato - The Embodiment of Scarlet Devil",
+      "discountPercent": 20,
+      "originalPrice": 1825,
+      "finalPrice": 0,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4659620/header.jpg",
+      "url": "https://store.steampowered.com/app/4659620/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 348040,
+      "name": "This War of Mine: War Child Charity",
+      "discountPercent": 20,
+      "originalPrice": 99,
+      "finalPrice": 79,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/348040/header.jpg",
+      "url": "https://store.steampowered.com/app/348040/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5530100,
+      "name": "Kotatsu Cat",
+      "discountPercent": 20,
+      "originalPrice": 189,
+      "finalPrice": 151,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530100/bfd48a573a4399e7b2e49deee896a376c87315df/header.jpg?t=1798217388",
+      "url": "https://store.steampowered.com/app/5530100/",
+      "endsAt": "2027-01-01T18:00:43.000Z",
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 4643090,
+      "name": "The NOexistenceN of Lilith",
+      "discountPercent": 20,
+      "originalPrice": 209,
+      "finalPrice": 167,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4643090/header.jpg",
+      "url": "https://store.steampowered.com/app/4643090/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4585340,
+      "name": "Horse Magnifier: The Full Horse",
+      "discountPercent": 20,
+      "originalPrice": 315,
+      "finalPrice": 252,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4585340/header.jpg",
+      "url": "https://store.steampowered.com/app/4585340/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3476280,
+      "name": "Brickrium",
+      "discountPercent": 20,
+      "originalPrice": 484,
+      "finalPrice": 387,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476280/28005b2528c7e891ffeac8bd969973dc76f4b828/header.jpg?t=1798214026",
+      "url": "https://store.steampowered.com/app/3476280/",
+      "endsAt": "2027-01-08T18:00:42.000Z",
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 2702170,
+      "name": "Strange Jigsaws",
+      "discountPercent": 20,
+      "originalPrice": 499,
+      "finalPrice": 399,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2702170/header.jpg",
+      "url": "https://store.steampowered.com/app/2702170/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1684410,
+      "name": "Seal World",
+      "discountPercent": 20,
+      "originalPrice": 499,
+      "finalPrice": 399,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1684410/header.jpg",
+      "url": "https://store.steampowered.com/app/1684410/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1070710,
+      "name": "Kind Words (lo fi chill beats to write to)",
+      "discountPercent": 20,
+      "originalPrice": 499,
+      "finalPrice": 399,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1070710/header.jpg",
+      "url": "https://store.steampowered.com/app/1070710/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1708150,
+      "name": "Juice Galaxy",
+      "discountPercent": 20,
+      "originalPrice": 499,
+      "finalPrice": 399,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1708150/header.jpg",
+      "url": "https://store.steampowered.com/app/1708150/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4169820,
+      "name": "永恒与星辰与日常",
+      "discountPercent": 20,
+      "originalPrice": 519,
+      "finalPrice": 415,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4169820/header.jpg",
+      "url": "https://store.steampowered.com/app/4169820/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5685630,
+      "name": "After-Hours Dungeon",
+      "discountPercent": 20,
+      "originalPrice": 579,
+      "finalPrice": 463,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685630/e802bbaf5a9ede5d77ddf0bc7b98820ecae66349/header.jpg?t=1798206248",
+      "url": "https://store.steampowered.com/app/5685630/",
+      "endsAt": "2027-01-01T18:00:07.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 2291760,
+      "name": "Papa's Freezeria Deluxe",
+      "discountPercent": 20,
+      "originalPrice": 589,
+      "finalPrice": 471,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2291760/header.jpg",
+      "url": "https://store.steampowered.com/app/2291760/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3259470,
+      "name": "Papa's Pizzeria Deluxe",
+      "discountPercent": 20,
+      "originalPrice": 589,
+      "finalPrice": 471,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3259470/header.jpg",
+      "url": "https://store.steampowered.com/app/3259470/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4173110,
+      "name": "Cirno! Solleva un masso",
+      "discountPercent": 20,
+      "originalPrice": 599,
+      "finalPrice": 479,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4173110/header.jpg",
+      "url": "https://store.steampowered.com/app/4173110/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3832490,
+      "name": "Antivirus Survivors 2003 Professional",
+      "discountPercent": 20,
+      "originalPrice": 615,
+      "finalPrice": 492,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3832490/header.jpg",
+      "url": "https://store.steampowered.com/app/3832490/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2986260,
+      "name": "Dreamlike Love with Seira",
+      "discountPercent": 20,
+      "originalPrice": 689,
+      "finalPrice": 551,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2986260/header.jpg",
+      "url": "https://store.steampowered.com/app/2986260/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4259360,
+      "name": "Milki Delivery",
+      "discountPercent": 20,
+      "originalPrice": 699,
+      "finalPrice": 559,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4259360/header.jpg",
+      "url": "https://store.steampowered.com/app/4259360/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3097300,
+      "name": "Creature Kitchen",
+      "discountPercent": 20,
+      "originalPrice": 779,
+      "finalPrice": 623,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3097300/header.jpg",
+      "url": "https://store.steampowered.com/app/3097300/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3144010,
+      "name": "Usagi Shima: Bunny Island",
+      "discountPercent": 20,
+      "originalPrice": 799,
+      "finalPrice": 639,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3144010/header.jpg",
+      "url": "https://store.steampowered.com/app/3144010/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3547270,
+      "name": "Worming from Home",
+      "discountPercent": 20,
+      "originalPrice": 815,
+      "finalPrice": 652,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3547270/header.jpg",
+      "url": "https://store.steampowered.com/app/3547270/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5053720,
+      "name": "My Naughty Nun: Forbidden Confession",
+      "discountPercent": 20,
+      "originalPrice": 969,
+      "finalPrice": 775,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053720/5818593c2d3e2b67ec15bb36651cd9083fe744be/header.jpg?t=1798216978",
+      "url": "https://store.steampowered.com/app/5053720/",
+      "endsAt": "2027-01-08T18:00:49.000Z",
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 2915460,
+      "name": "OneShot: World Machine Edition",
+      "discountPercent": 20,
+      "originalPrice": 975,
+      "finalPrice": 780,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2915460/header.jpg",
+      "url": "https://store.steampowered.com/app/2915460/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 2073910,
+      "name": "A Webbing Journey",
+      "discountPercent": 20,
+      "originalPrice": 999,
+      "finalPrice": 799,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2073910/header.jpg",
+      "url": "https://store.steampowered.com/app/2073910/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4111370,
+      "name": "Birdwatching Notebook",
+      "discountPercent": 20,
+      "originalPrice": 1025,
+      "finalPrice": 820,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4111370/header.jpg",
+      "url": "https://store.steampowered.com/app/4111370/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3599690,
+      "name": "Funi Raccoon Game",
+      "discountPercent": 20,
+      "originalPrice": 1179,
+      "finalPrice": 943,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3599690/header.jpg",
+      "url": "https://store.steampowered.com/app/3599690/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4739500,
+      "name": "JOHN GLEEP",
+      "discountPercent": 20,
+      "originalPrice": 1199,
+      "finalPrice": 959,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4739500/header.jpg",
+      "url": "https://store.steampowered.com/app/4739500/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5288740,
+      "name": "Lumi: A Cat in the Mist",
+      "discountPercent": 20,
+      "originalPrice": 1449,
+      "finalPrice": 1159,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/d3a7bf672debb52966702a773d1bafe830567f5b/header.jpg?t=1798221888",
+      "url": "https://store.steampowered.com/app/5288740/",
+      "endsAt": "2027-01-08T18:00:14.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 3752270,
+      "name": "DELTARUNE Soundtrack",
+      "discountPercent": 20,
+      "originalPrice": 1449,
+      "finalPrice": 1159,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3752270/header.jpg",
+      "url": "https://store.steampowered.com/app/3752270/",
+      "endsAt": null,
+      "platforms": [],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4833450,
+      "name": "Money for Girls: Amortized",
+      "discountPercent": 20,
+      "originalPrice": 1478,
+      "finalPrice": 1182,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4833450/header.jpg",
+      "url": "https://store.steampowered.com/app/4833450/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3084280,
+      "name": "Threefold Recital 三相奇谈",
+      "discountPercent": 20,
+      "originalPrice": 1499,
+      "finalPrice": 1199,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3084280/header.jpg",
+      "url": "https://store.steampowered.com/app/3084280/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4019220,
+      "name": "Dressmaker",
+      "discountPercent": 20,
+      "originalPrice": 1547,
+      "finalPrice": 1237,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4019220/header.jpg",
+      "url": "https://store.steampowered.com/app/4019220/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4088360,
+      "name": "Funeral for the Sun",
+      "discountPercent": 20,
+      "originalPrice": 1949,
+      "finalPrice": 1559,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4088360/header.jpg",
+      "url": "https://store.steampowered.com/app/4088360/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1696770,
+      "name": "The Mermaid Mask",
+      "discountPercent": 20,
+      "originalPrice": 2049,
+      "finalPrice": 1639,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1696770/header.jpg",
+      "url": "https://store.steampowered.com/app/1696770/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4576490,
+      "name": "Casualties: Unknown",
+      "discountPercent": 20,
+      "originalPrice": 2199,
+      "finalPrice": 1759,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4576490/header.jpg",
+      "url": "https://store.steampowered.com/app/4576490/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 1671210,
+      "name": "DELTARUNE",
+      "discountPercent": 20,
+      "originalPrice": 2399,
+      "finalPrice": 1919,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1671210/header.jpg",
+      "url": "https://store.steampowered.com/app/1671210/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4530370,
+      "name": "Football Manager 27",
+      "discountPercent": 20,
+      "originalPrice": 5999,
+      "finalPrice": 4799,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+      "url": "https://store.steampowered.com/app/4530370/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 4219000,
+      "name": "World without Time",
+      "discountPercent": 17,
+      "originalPrice": 1499,
+      "finalPrice": 1244,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4219000/21d0e02edf5d3efd85003a773c59e93b8104e1c8/header.jpg?t=1798206056",
+      "url": "https://store.steampowered.com/app/4219000/",
+      "endsAt": "2027-01-08T18:00:55.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5778650,
+      "name": "L’ultima bufera di neve",
+      "discountPercent": 15,
+      "originalPrice": 189,
+      "finalPrice": 160,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778650/cb41117221061c244e38699bc7fba83ab1630edd/header_italian.jpg?t=1798201232",
+      "url": "https://store.steampowered.com/app/5778650/",
+      "endsAt": "2027-01-08T18:00:30.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5448380,
+      "name": "MY WIFE IS A PORN STAR: TOKYO",
+      "discountPercent": 15,
+      "originalPrice": 609,
+      "finalPrice": 517,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448380/65dc2b95959c63a5de659ff2847b4c9059c5bd8d/header.jpg?t=1798220225",
+      "url": "https://store.steampowered.com/app/5448380/",
+      "endsAt": "2027-01-08T18:00:04.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 3285880,
+      "name": "MONOMOON",
+      "discountPercent": 15,
+      "originalPrice": 1199,
+      "finalPrice": 1019,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3285880/header.jpg",
+      "url": "https://store.steampowered.com/app/3285880/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 4832890,
+      "name": "A Healer's Almanac",
+      "discountPercent": 15,
+      "originalPrice": 1449,
+      "finalPrice": 1231,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832890/67654d469ad3805f0961ce94d548cc304e61c2e5/header.jpg?t=1798216268",
+      "url": "https://store.steampowered.com/app/4832890/",
+      "endsAt": "2027-01-08T18:00:31.000Z",
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5525960,
+      "name": "Crown & Claw",
+      "discountPercent": 15,
+      "originalPrice": 2449,
+      "finalPrice": 2081,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525960/5566c21e26fd0c963673ffc9042ae5cac469c066/header.jpg?t=1798203703",
+      "url": "https://store.steampowered.com/app/5525960/",
+      "endsAt": "2027-01-08T18:00:42.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5651240,
+      "name": "摸鱼修个仙",
+      "discountPercent": 10,
+      "originalPrice": 200,
+      "finalPrice": 180,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651240/1043986e799a69c609c9bd09dfdec0b585722769/header.jpg?t=1798209219",
+      "url": "https://store.steampowered.com/app/5651240/",
+      "endsAt": "2027-01-08T18:00:37.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 2112520,
+      "name": "her tears were my light",
+      "discountPercent": 10,
+      "originalPrice": 299,
+      "finalPrice": 269,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2112520/header.jpg",
+      "url": "https://store.steampowered.com/app/2112520/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3559510,
+      "name": "Capsule Lover",
+      "discountPercent": 10,
+      "originalPrice": 415,
+      "finalPrice": 373,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3559510/header.jpg",
+      "url": "https://store.steampowered.com/app/3559510/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5785770,
+      "name": "A Lot of Snow",
+      "discountPercent": 10,
+      "originalPrice": 489,
+      "finalPrice": 440,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785770/693e532be371a29f8400902dd667e44ffc28764c/header.jpg?t=1798228391",
+      "url": "https://store.steampowered.com/app/5785770/",
+      "endsAt": "2027-01-01T18:00:09.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5655910,
+      "name": "The Simulation Project",
+      "discountPercent": 10,
+      "originalPrice": 489,
+      "finalPrice": 440,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655910/e4d85926673b7d9cce82fb7a3284dd57e2e3a2e8/header.jpg?t=1798197239",
+      "url": "https://store.steampowered.com/app/5655910/",
+      "endsAt": "2027-01-01T18:00:52.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5577700,
+      "name": "Wheels Optional",
+      "discountPercent": 10,
+      "originalPrice": 499,
+      "finalPrice": 449,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577700/39a30d1e7bb2fdd9cc9255edd7f6d549260e5a5e/header.jpg?t=1798230304",
+      "url": "https://store.steampowered.com/app/5577700/",
+      "endsAt": "2027-01-08T18:00:40.000Z",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 3238580,
+      "name": "A World of Keflings",
+      "discountPercent": 10,
+      "originalPrice": 1179,
+      "finalPrice": 1061,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3238580/header.jpg",
+      "url": "https://store.steampowered.com/app/3238580/",
+      "endsAt": null,
+      "platforms": [
+        "windows"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3054820,
+      "name": "でびるコネクショん",
+      "discountPercent": 10,
+      "originalPrice": 1666,
+      "finalPrice": 1499,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3054820/header.jpg",
+      "url": "https://store.steampowered.com/app/3054820/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 3618850,
+      "name": "Pronoun Palace",
+      "discountPercent": 10,
+      "originalPrice": 2049,
+      "finalPrice": 1844,
+      "currency": "EUR",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3618850/header.jpg",
+      "url": "https://store.steampowered.com/app/3618850/",
+      "endsAt": null,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "source": "search",
+      "owned": false
+    }
+  ],
+  "lastRun": {
+    "at": "2026-12-25T20:55:18.720Z",
+    "ok": true,
+    "partial": false,
+    "sources": [
+      {
+        "name": "Steam – offerte in evidenza",
+        "ok": true,
+        "items": 40
+      },
+      {
+        "name": "Steam – ricerca offerte (pagina 1)",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "name": "Steam – ricerca offerte (pagina 2)",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "name": "Steam – ricerca offerte (pagina 3)",
+        "ok": true,
+        "items": 50
+      }
+    ],
+    "errors": []
+  }
 }

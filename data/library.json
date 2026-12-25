@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:02:48.461Z",
+  "updatedAt": "2026-12-25T20:55:18.720Z",
   "method": "steam-api",
   "profileUrl": "https://steamcommunity.com/profiles/76561199204355925/",
   "displayName": "123edoa",
@@ -435,7 +435,7 @@
       "appid": 431960,
       "name": "Wallpaper Engine",
       "playtimeMinutes": 219,
-      "playtime2Weeks": 7,
+      "playtime2Weeks": 0,
       "lastPlayed": "2026-12-11T20:46:21.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/431960/library_600x900.jpg",
@@ -1281,9 +1281,9 @@
     {
       "appid": 2406770,
       "name": "Bodycam",
-      "playtimeMinutes": 1,
-      "playtime2Weeks": 1,
-      "lastPlayed": "2026-12-25T19:43:06.000Z",
+      "playtimeMinutes": 35,
+      "playtime2Weeks": 35,
+      "lastPlayed": "2026-12-25T20:16:52.000Z",
       "image": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/header.jpg",
       "capsule": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/library_600x900.jpg",
       "storeUrl": "https://store.steampowered.com/app/2406770/",
