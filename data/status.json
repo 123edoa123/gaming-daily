@@ -2,22 +2,22 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-25T20:55:18.720Z",
-    "startedAt": "2026-12-25T20:55:18.721Z",
-    "finishedAt": "2026-12-25T20:55:25.743Z",
-    "durationSec": 7,
+    "runId": "2026-12-26T19:02:00.876Z",
+    "startedAt": "2026-12-26T19:02:00.878Z",
+    "finishedAt": "2026-12-26T19:02:03.356Z",
+    "durationSec": 2.5,
     "ok": true,
-    "partial": false,
-    "newCount": 0,
-    "totalCount": 690,
+    "partial": true,
+    "newCount": 4,
+    "totalCount": 694,
     "libraryMethod": "steam-api",
     "libraryCount": 144,
-    "trigger": "workflow_dispatch",
+    "trigger": "schedule",
     "sources": [
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 94,
+        "items": 82,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -36,32 +36,32 @@
       {
         "name": "Steam Blog",
         "ok": true,
-        "items": 4,
+        "items": 3,
         "error": null
       },
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 6,
+        "items": 3,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 9,
+        "items": 8,
         "error": null
       },
       {
         "name": "Rock Paper Shotgun",
         "ok": true,
-        "items": 2,
+        "items": 1,
         "error": null
       },
       {
         "name": "VGC",
-        "ok": true,
-        "items": 1,
-        "error": null
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "name": "GameSpot",
@@ -72,11 +72,17 @@
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 9,
+        "items": 10,
         "error": null
       }
     ],
-    "errors": [],
+    "errors": [
+      {
+        "scope": "VGC",
+        "message": "HTTP 403",
+        "severity": "warning"
+      }
+    ],
     "libraryAttempts": [
       {
         "method": "steam-api",
@@ -84,9 +90,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-25T20:55:25.743Z",
-  "lastSuccessRunId": "2026-12-25T20:55:18.720Z",
+  "lastSuccessAt": "2026-12-26T19:02:03.356Z",
+  "lastSuccessRunId": "2026-12-26T19:02:00.876Z",
   "runs": [
+    {
+      "runId": "2026-12-26T19:02:00.876Z",
+      "startedAt": "2026-12-26T19:02:00.878Z",
+      "finishedAt": "2026-12-26T19:02:03.356Z",
+      "durationSec": 2.5,
+      "ok": true,
+      "partial": true,
+      "newCount": 4,
+      "totalCount": 694,
+      "libraryMethod": "steam-api",
+      "libraryCount": 144,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-25T20:55:18.720Z",
       "startedAt": "2026-12-25T20:55:18.721Z",
