@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}        # pulsante "Run workflow" per un aggiornamento manuale
   push:
     branches: [main]
-    paths: ['index.html', 'offerte.html', 'config/**']   # ripubblica il sito quando modifichi il frontend
+    paths: ['index.html', 'offerte.html', 'tiktok.html', 'config/**']   # ripubblica il sito quando modifichi il frontend
 
 permissions:
   contents: write

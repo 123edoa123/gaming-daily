@@ -16,6 +16,7 @@ L'ho costruito perché ero stanco di saltare tra Steam, i blog degli sviluppator
 - **Non duplica e non dimentica:** se una notizia arriva da più fonti la tengo una volta sola, e lo storico resta per 120 giorni.
 - **Segnala i problemi:** se una fonte non risponde lo vedo subito nella scheda *Stato*.
 - **Ha una pagina Offerte Steam:** solo i giochi in sconto, con filtri per sconto e prezzo, ordinamento, scadenza dell'offerta e l'indicazione di quelli che ho già.
+- **Ha una pagina TikTok:** tutti i miei video, da guardare lì o su TikTok, e il tasto per seguirmi. Quelli nuovi si aggiungono da soli.
 - **Funziona ovunque:** PC, tablet e smartphone, in dark mode.
 
 ## 🛠️ Come l'ho fatto
@@ -34,7 +35,9 @@ Tutto è gratuito e non serve nessun server.
 index.html              → la dashboard
 scripts/collect.mjs     → raccoglie e organizza le notizie
 scripts/deals.mjs       → raccoglie le offerte di Steam
+scripts/tiktok.mjs      → aggiorna l'elenco dei miei video TikTok (solo i link)
 offerte.html          → pagina delle offerte Steam
+tiktok.html           → pagina dei miei video TikTok
 scripts/lib/            → Steam, RSS, categorie, storico
 config/config.json      → fonti, giochi seguiti, impostazioni
 data/                   → notizie, libreria e stato (aggiornati ogni giorno)
