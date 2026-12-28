@@ -27,7 +27,8 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .vid:hover{transform:translateY(-3px);border-color:var(--line-2)}
 .play{position:relative;display:block;width:100%;aspect-ratio:9/14;padding:0;border:0;cursor:pointer;overflow:hidden;background:repeating-linear-gradient(135deg,#182029 0 10px,#161c24 10px 20px)}
 .play:focus-visible{outline-offset:-3px}
-.play .ph{position:absolute;inset:0;display:grid;place-items:center;font:700 40px var(--display);color:var(--line-2)}
+.play .ph{position:absolute;inset:0;container-type:inline-size;padding:16% 8% 0;background:linear-gradient(180deg,rgba(200,255,61,.16),transparent 55%)}
+.play .ph b{font:700 min(34px,calc(125cqw/var(--n)))/1.1 var(--display);color:var(--accent)}
 .play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .play .ico{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;display:grid;place-items:center;background:rgba(11,13,16,.72);border:1px solid rgba(255,255,255,.25);transition:background .2s,color .2s}
 .play:hover .ico{background:var(--accent);color:var(--accent-ink)}
@@ -38,8 +39,11 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .vid .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:auto;font:12px var(--mono);color:var(--dim)}
 .vid .foot a{color:var(--info);text-decoration:none;padding:4px 0}
 .vid .foot a:hover{text-decoration:underline}
-.live{margin-top:26px}
-.live iframe{display:block;width:100%;max-width:780px;height:480px;border:0;border-radius:var(--radius);background:var(--panel)}
+.sh{display:flex;align-items:baseline;gap:12px;margin:6px 0 12px}
+.sh h2{margin:0;font:700 15px var(--display);letter-spacing:.12em;text-transform:uppercase}
+.sh .sub{font:12px var(--mono);color:var(--dim)}
+.sh::after{content:'';flex:1;height:1px;background:var(--line);align-self:center}
+.live iframe{display:block;width:100%;max-width:780px;height:480px;margin-bottom:24px;border:0;border-radius:var(--radius);background:var(--panel);color-scheme:light}
 dialog{width:min(420px,calc(100vw - 24px));max-width:none;max-height:none;padding:0;border:1px solid var(--line-2);border-radius:var(--radius);background:var(--panel);color:var(--text);overflow:hidden}
 dialog::backdrop{background:rgba(5,7,9,.86)}
 .dlg-top{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px}
@@ -51,7 +55,7 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
 .dlg-foot{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
 .dlg-foot .btn{height:42px;padding:0 10px;font-size:12.5px}
 @media (prefers-reduced-motion:reduce){*,::after,::before{animation:none!important;transition:none!important}}
-@media (max-width:640px){.wrap{padding:0 16px}.brand h1{font-size:19px}.meta{width:100%}.controls{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}.follow .btn{width:100%}.vid .body{padding:10px 11px 12px}.vid h3{font-size:13.5px}}
+@media (max-width:640px){.wrap{padding:0 16px}.brand h1{font-size:19px}.meta{width:100%}.controls{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}.follow .btn{width:100%}.live iframe{height:412px}.vid .body{padding:10px 11px 12px}.vid h3{font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -74,6 +78,12 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
 
   <div id="alerts"></div>
 
+  <section class="live" id="live" hidden>
+    <div class="sh"><h2>Appena usciti</h2><span class="sub">in diretta da TikTok</span></div>
+    <div id="liveBox"></div>
+    <div class="sh" id="allHead"><h2>Tutti i video</h2></div>
+  </section>
+
   <div class="controls" id="controls">
     <div class="field"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cerca un video, un gioco, un hashtag…" autocomplete="off" aria-label="Cerca un video"></div>
     <div class="field"><select id="sort" aria-label="Ordinamento"><option value="recent">Più recenti</option><option value="views">Più visti</option></select></div>
@@ -82,7 +92,6 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
 
   <div class="grid" id="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
   <div class="empty" id="empty" hidden></div>
-  <section class="live" id="live" hidden></section>
 </main>
 
 <dialog id="dlg" aria-labelledby="dlgTitle">
@@ -95,7 +104,7 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
 <script>
 (() => {
   const $ = (id) => document.getElementById(id);
-  const STALE_MS = 3 * 864e5; // oltre 3 giorni l'elenco potrebbe non avere gli ultimi video
+  const FRESH_MS = 36 * 36e5; // l'elenco si rilegge una volta al giorno
   const dayFmt = (opts) => new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'short', timeZone: 'Europe/Rome', ...opts });
   const thisYear = new Date().getFullYear();
   const day = (d) => dayFmt(d.getFullYear() === thisYear ? {} : { year: 'numeric' }).format(d);
@@ -119,8 +128,16 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
     $('dlg').showModal();
   }
 
+  /** Sfondo senza copertina: il primo hashtag del video, grande quanto entra. */
+  function placeholder(v) {
+    const text = `#${v.tags?.[0] || 'gamingdaily'}`;
+    const word = el('b', { textContent: text });
+    word.style.setProperty('--n', text.length);
+    return el('span', { className: 'ph', ariaHidden: 'true' }, word);
+  }
+
   function card(v) {
-    const play = el('button', { className: 'play', type: 'button', ariaLabel: `Guarda: ${v.title || 'video TikTok'}` }, el('span', { className: 'ph', ariaHidden: 'true', textContent: 'GD' }));
+    const play = el('button', { className: 'play', type: 'button', ariaLabel: `Guarda: ${v.title || 'video TikTok'}` }, placeholder(v));
     // Le copertine sono link di TikTok che scadono: se non valgono più resta lo sfondo del sito.
     if (v.cover && !(v.coverExpiresAt && Date.parse(v.coverExpiresAt) < Date.now())) {
       const img = el('img', { alt: '', loading: 'lazy', referrerPolicy: 'no-referrer' });
@@ -151,10 +168,9 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
     if (!list.length) $('empty').replaceChildren(el('h3', { textContent: data.items.length ? 'Nessun video trovato' : 'Qui non c’è ancora nessun video' }), el('div', { textContent: data.items.length ? 'Prova con un’altra parola.' : 'Li trovi tutti sul mio profilo TikTok.' }));
   }
 
-  /** Se l'elenco è vecchio o manca, mostra anche il riquadro ufficiale di TikTok con gli ultimi video. */
-  function showLive(message) {
-    $('alerts').replaceChildren(el('div', { className: 'alert warn', textContent: message }));
-    $('live').replaceChildren(el('iframe', { src: `https://www.tiktok.com/embed/@${data.username}`, title: 'Ultimi video dal profilo TikTok', loading: 'lazy' }));
+  /** Riquadro ufficiale di TikTok: mostra sempre gli ultimi video, anche quelli non ancora nell'elenco. */
+  function showLive() {
+    $('liveBox').replaceChildren(el('iframe', { src: `https://www.tiktok.com/embed/@${data.username}`, title: 'Ultimi video dal profilo TikTok', loading: 'lazy' }));
     $('live').hidden = false;
   }
 
@@ -166,17 +182,19 @@ dialog::backdrop{background:rgba(5,7,9,.86)}
     } catch {
       $('dot').classList.add('err');
       $('upd').textContent = 'Elenco non disponibile';
-      showLive('Non riesco a leggere l’elenco dei video. Qui sotto trovi gli ultimi direttamente da TikTok.');
-      for (const id of ['controls', 'bar', 'grid']) $(id).hidden = true;
+      $('alerts').replaceChildren(el('div', { className: 'alert warn', textContent: 'Non riesco a leggere l’elenco completo. Qui sotto trovi gli ultimi video direttamente da TikTok.' }));
+      showLive();
+      for (const id of ['allHead', 'controls', 'bar', 'grid']) $(id).hidden = true;
       return;
     }
-    const stale = !data.updatedAt || Date.now() - Date.parse(data.updatedAt) > STALE_MS;
-    $('dot').classList.add(stale ? 'warn' : 'ok');
-    $('upd').textContent = data.updatedAt ? `Aggiornato il ${stamp.format(new Date(data.updatedAt))}` : 'Mai aggiornato';
+    // TikTok spesso rifiuta le richieste dei server di GitHub: in quel caso gli ultimi video li mostra il riquadro ufficiale.
+    const fresh = data.lastRun?.ok && data.updatedAt && Date.now() - Date.parse(data.updatedAt) < FRESH_MS;
+    if (!fresh) showLive();
+    $('dot').classList.add('ok');
+    $('upd').textContent = data.updatedAt ? `Elenco del ${stamp.format(new Date(data.updatedAt))}` : 'Mai aggiornato';
     $('cVideos').textContent = data.items.length;
     $('stats').textContent = [data.followers != null && `${full.format(data.followers)} follower`, plural(data.items.length)].filter(Boolean).join(' · ');
     document.querySelectorAll('[data-profile]').forEach((a) => { a.href = profile(); });
-    if (stale) showLive('L’elenco non si aggiorna da qualche giorno: qui sotto, in fondo, trovi gli ultimi video direttamente da TikTok.');
     render();
   }
 
