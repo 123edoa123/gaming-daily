@@ -11,6 +11,7 @@ import { fetchLibrary, pickLibraryGames, fetchSteamNews } from './lib/steam.mjs'
 import { fetchRssSource, buildGameMatcher } from './lib/rss.mjs';
 import { mapLimit } from './lib/util.mjs';
 import { runDeals } from './deals.mjs';
+import { runTiktok } from './tiktok.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -150,6 +151,13 @@ export async function run({ rootDir = ROOT, fetchImpl = globalThis.fetch, now = 
     await runDeals({ rootDir, fetchImpl, now, env, log, cfg });
   } catch (err) {
     log(`Offerte Steam: errore imprevisto (${err.message})`);
+  }
+
+  // 6) Video TikTok: stessa regola, un errore qui non blocca il resto
+  try {
+    await runTiktok({ rootDir, fetchImpl, now, log, cfg });
+  } catch (err) {
+    log(`Video TikTok: errore imprevisto (${err.message})`);
   }
 
   log(`Fatto: ${added.length} nuove notizie, ${newsItems.length} nello storico${summary.partial ? ' (con fonti non disponibili)' : ''}`);

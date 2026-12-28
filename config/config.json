@@ -19,6 +19,15 @@
 
   "pinnedAppIds": [],
 
+  "tiktok": {
+    "username": "123edoa",
+    "titles": {
+      "7723982512476802326": "Hotel 13, il mio gioco horror"
+    },
+    "extraVideos": [],
+    "hide": []
+  },
+
   "famousGames": [
     { "appid": 730, "name": "Counter-Strike 2", "aliases": ["CS2", "Counter-Strike"] },
     { "appid": 570, "name": "Dota 2", "aliases": [] },
