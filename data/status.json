@@ -2,17 +2,17 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-28T22:44:40.934Z",
-    "startedAt": "2026-12-28T22:44:40.935Z",
-    "finishedAt": "2026-12-28T22:44:43.733Z",
-    "durationSec": 2.8,
+    "runId": "2026-12-28T23:55:33.283Z",
+    "startedAt": "2026-12-28T23:55:33.285Z",
+    "finishedAt": "2026-12-28T23:55:36.550Z",
+    "durationSec": 3.3,
     "ok": true,
     "partial": false,
-    "newCount": 13,
+    "newCount": 0,
     "totalCount": 713,
     "libraryMethod": "steam-api",
     "libraryCount": 144,
-    "trigger": "workflow_dispatch",
+    "trigger": "schedule",
     "sources": [
       {
         "name": "Steam News API",
@@ -42,7 +42,7 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 3,
+        "items": 2,
         "error": null
       },
       {
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-28T22:44:43.733Z",
-  "lastSuccessRunId": "2026-12-28T22:44:40.934Z",
+  "lastSuccessAt": "2026-12-28T23:55:36.550Z",
+  "lastSuccessRunId": "2026-12-28T23:55:33.283Z",
   "runs": [
+    {
+      "runId": "2026-12-28T23:55:33.283Z",
+      "startedAt": "2026-12-28T23:55:33.285Z",
+      "finishedAt": "2026-12-28T23:55:36.550Z",
+      "durationSec": 3.3,
+      "ok": true,
+      "partial": false,
+      "newCount": 0,
+      "totalCount": 713,
+      "libraryMethod": "steam-api",
+      "libraryCount": 144,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-28T22:44:40.934Z",
       "startedAt": "2026-12-28T22:44:40.935Z",

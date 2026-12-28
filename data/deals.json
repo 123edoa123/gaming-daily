@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T22:44:40.934Z",
+  "updatedAt": "2026-12-28T23:55:33.283Z",
   "country": "it",
-  "count": 184,
+  "count": 182,
   "items": [
     {
       "appid": 1307580,
@@ -854,6 +854,22 @@
       "owned": false
     },
     {
+      "appid": 4095500,
+      "name": "Menacetide",
+      "discountPercent": 50,
+      "originalPrice": 499,
+      "finalPrice": 249,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4095500/da8855f879779242e135f0caed65696a241726c8/header.jpg?t=1798502037",
+      "url": "https://store.steampowered.com/app/4095500/",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
       "appid": 3247500,
       "name": "シューターズ レディ！",
       "discountPercent": 50,
@@ -1298,6 +1314,38 @@
       "owned": false
     },
     {
+      "appid": 5308370,
+      "name": "EVERYONE SAYS B",
+      "discountPercent": 40,
+      "originalPrice": 99,
+      "finalPrice": 59,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308370/77ca3bf2d965db458eed96adc47b8de7b6bd6135/header.jpg?t=1798493979",
+      "url": "https://store.steampowered.com/app/5308370/",
+      "endsAt": "2027-01-04T18:00:14.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
+      "appid": 5586780,
+      "name": "Penguin Shop",
+      "discountPercent": 40,
+      "originalPrice": 342,
+      "finalPrice": 205,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586780/56b4186cd3b2764fae7dedfac608f06c2e6ae9d0/header.jpg?t=1798481063",
+      "url": "https://store.steampowered.com/app/5586780/",
+      "endsAt": "2027-01-11T18:00:21.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
+    },
+    {
       "appid": 1500740,
       "name": "Snail Simulator",
       "discountPercent": 40,
@@ -1480,6 +1528,22 @@
       ],
       "source": "featured",
       "owned": true
+    },
+    {
+      "appid": 5073470,
+      "name": "Tactical Tile Breaker Incremental",
+      "discountPercent": 38,
+      "originalPrice": 645,
+      "finalPrice": 399,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073470/732ca7c40bac61fc4a241c829ef05dde3643508a/header.jpg?t=1798486376",
+      "url": "https://store.steampowered.com/app/5073470/",
+      "endsAt": "2027-01-11T18:00:54.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
+      "owned": false
     },
     {
       "appid": 1926210,
@@ -1734,22 +1798,6 @@
       "owned": false
     },
     {
-      "appid": 4913850,
-      "name": "Ultradimensional",
-      "discountPercent": 30,
-      "originalPrice": 1025,
-      "finalPrice": 717,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913850/f4675d72071a6f8202ecceebdec5b3e95f09cbf6/header.jpg?t=1798474917",
-      "url": "https://store.steampowered.com/app/4913850/",
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "platforms": [
-        "windows"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
       "appid": 1901370,
       "name": "Ib",
       "discountPercent": 30,
@@ -1878,22 +1926,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
       "url": "https://store.steampowered.com/app/4435490/",
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "platforms": [
-        "windows"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
-      "appid": 5591750,
-      "name": "Liquidators",
-      "discountPercent": 25,
-      "originalPrice": 289,
-      "finalPrice": 216,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591750/cc4422b48b33e20509428cffe4d90075e1f98c78/header.jpg?t=1798475114",
-      "url": "https://store.steampowered.com/app/5591750/",
-      "endsAt": "2027-01-04T18:00:13.000Z",
       "platforms": [
         "windows"
       ],
@@ -2188,15 +2220,15 @@
       "owned": false
     },
     {
-      "appid": 5662250,
-      "name": "Web Buddy",
+      "appid": 5782260,
+      "name": "Ghostly Laundry",
       "discountPercent": 20,
-      "originalPrice": 289,
-      "finalPrice": 231,
+      "originalPrice": 242,
+      "finalPrice": 193,
       "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662250/6ff63244f69403b78b25bc6fd5a179387e870c77/header.jpg?t=1798475203",
-      "url": "https://store.steampowered.com/app/5662250/",
-      "endsAt": "2027-01-11T18:00:40.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782260/cac15b310c69618a105a7e1b09763fe1fbef51b2/header.jpg?t=1798481326",
+      "url": "https://store.steampowered.com/app/5782260/",
+      "endsAt": "2027-01-05T18:00:45.000Z",
       "platforms": [
         "windows"
       ],
@@ -2544,40 +2576,6 @@
       "owned": false
     },
     {
-      "appid": 5852820,
-      "name": "PuzzleClicks",
-      "discountPercent": 20,
-      "originalPrice": 999,
-      "finalPrice": 799,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852820/c3f768811a6715c7043e53ab63e1477c20d6c7d1/header.jpg?t=1798473770",
-      "url": "https://store.steampowered.com/app/5852820/",
-      "endsAt": "2027-01-11T18:00:48.000Z",
-      "platforms": [
-        "windows"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
-      "appid": 5793040,
-      "name": "The Incredible Gizmo",
-      "discountPercent": 20,
-      "originalPrice": 999,
-      "finalPrice": 799,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793040/1d3c318cb7153ee095b6886888e9cd7cb03e7525/header.jpg?t=1798473563",
-      "url": "https://store.steampowered.com/app/5793040/",
-      "endsAt": "2027-01-04T18:00:20.000Z",
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
       "appid": 2073910,
       "name": "A Webbing Journey",
       "discountPercent": 20,
@@ -2646,6 +2644,22 @@
         "linux"
       ],
       "source": "search",
+      "owned": false
+    },
+    {
+      "appid": 5711790,
+      "name": "1914 POWERS IN UPHEAVAL",
+      "discountPercent": 20,
+      "originalPrice": 1449,
+      "finalPrice": 1159,
+      "currency": "EUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711790/ff942c4aadff38964e21552a802bc72396849c4d/header.jpg?t=1798481659",
+      "url": "https://store.steampowered.com/app/5711790/",
+      "endsAt": "2027-01-11T18:00:17.000Z",
+      "platforms": [
+        "windows"
+      ],
+      "source": "featured",
       "owned": false
     },
     {
@@ -2814,22 +2828,6 @@
       "owned": false
     },
     {
-      "appid": 2489340,
-      "name": "The One Who Stands Behind",
-      "discountPercent": 15,
-      "originalPrice": 489,
-      "finalPrice": 415,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489340/header.jpg?t=1798477625",
-      "url": "https://store.steampowered.com/app/2489340/",
-      "endsAt": "2027-01-04T18:00:05.000Z",
-      "platforms": [
-        "windows"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
       "appid": 5768690,
       "name": "Medieval Idle Prayer",
       "discountPercent": 15,
@@ -2946,22 +2944,6 @@
       "owned": false
     },
     {
-      "appid": 4861640,
-      "name": "That pricing man定价人",
-      "discountPercent": 10,
-      "originalPrice": 499,
-      "finalPrice": 449,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861640/69741b4c917f859365fc55fa3009ac756034b45c/header.jpg?t=1798473480",
-      "url": "https://store.steampowered.com/app/4861640/",
-      "endsAt": "2027-01-11T18:00:58.000Z",
-      "platforms": [
-        "windows"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
       "appid": 3660370,
       "name": "Absorber 2",
       "discountPercent": 10,
@@ -2974,22 +2956,6 @@
       "platforms": [
         "windows",
         "linux"
-      ],
-      "source": "featured",
-      "owned": false
-    },
-    {
-      "appid": 5794190,
-      "name": "TenK Breakout",
-      "discountPercent": 10,
-      "originalPrice": 779,
-      "finalPrice": 701,
-      "currency": "EUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794190/96799fe1cf02bfc29dea41a70ce45d6311d5274b/header.jpg?t=1798476640",
-      "url": "https://store.steampowered.com/app/5794190/",
-      "endsAt": "2027-01-04T18:00:54.000Z",
-      "platforms": [
-        "windows"
       ],
       "source": "featured",
       "owned": false
@@ -3079,7 +3045,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T22:44:40.934Z",
+    "at": "2026-12-28T23:55:33.283Z",
     "ok": true,
     "partial": false,
     "sources": [
