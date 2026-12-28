@@ -2,29 +2,29 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-27T19:02:03.883Z",
-    "startedAt": "2026-12-27T19:02:03.885Z",
-    "finishedAt": "2026-12-27T19:02:07.926Z",
-    "durationSec": 4,
+    "runId": "2026-12-28T22:44:40.934Z",
+    "startedAt": "2026-12-28T22:44:40.935Z",
+    "finishedAt": "2026-12-28T22:44:43.733Z",
+    "durationSec": 2.8,
     "ok": true,
     "partial": false,
-    "newCount": 6,
-    "totalCount": 700,
+    "newCount": 13,
+    "totalCount": 713,
     "libraryMethod": "steam-api",
     "libraryCount": 144,
-    "trigger": "schedule",
+    "trigger": "workflow_dispatch",
     "sources": [
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 68,
+        "items": 63,
         "detail": "55/55 giochi letti",
         "error": null
       },
       {
         "name": "PlayStation Blog",
         "ok": true,
-        "items": 5,
+        "items": 4,
         "error": null
       },
       {
@@ -42,7 +42,7 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 5,
+        "items": 3,
         "error": null
       },
       {
@@ -60,19 +60,19 @@
       {
         "name": "VGC",
         "ok": true,
-        "items": 0,
+        "items": 1,
         "error": null
       },
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 7,
+        "items": 4,
         "error": null
       },
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 6,
+        "items": 8,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-27T19:02:07.926Z",
-  "lastSuccessRunId": "2026-12-27T19:02:03.883Z",
+  "lastSuccessAt": "2026-12-28T22:44:43.733Z",
+  "lastSuccessRunId": "2026-12-28T22:44:40.934Z",
   "runs": [
+    {
+      "runId": "2026-12-28T22:44:40.934Z",
+      "startedAt": "2026-12-28T22:44:40.935Z",
+      "finishedAt": "2026-12-28T22:44:43.733Z",
+      "durationSec": 2.8,
+      "ok": true,
+      "partial": false,
+      "newCount": 13,
+      "totalCount": 713,
+      "libraryMethod": "steam-api",
+      "libraryCount": 144,
+      "trigger": "workflow_dispatch"
+    },
     {
       "runId": "2026-12-27T19:02:03.883Z",
       "startedAt": "2026-12-27T19:02:03.885Z",
