@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-28T23:55:33.283Z",
-    "startedAt": "2026-12-28T23:55:33.285Z",
-    "finishedAt": "2026-12-28T23:55:36.550Z",
+    "runId": "2026-12-29T21:28:11.864Z",
+    "startedAt": "2026-12-29T21:28:11.866Z",
+    "finishedAt": "2026-12-29T21:28:15.119Z",
     "durationSec": 3.3,
     "ok": true,
     "partial": false,
-    "newCount": 0,
-    "totalCount": 713,
+    "newCount": 19,
+    "totalCount": 732,
     "libraryMethod": "steam-api",
     "libraryCount": 144,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 63,
+        "items": 72,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -42,13 +42,13 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 2,
+        "items": 4,
         "error": null
       },
       {
         "name": "Eurogamer",
         "ok": true,
-        "items": 8,
+        "items": 10,
         "error": null
       },
       {
@@ -66,13 +66,13 @@
       {
         "name": "GameSpot",
         "ok": true,
-        "items": 4,
+        "items": 3,
         "error": null
       },
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 8,
+        "items": 10,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-28T23:55:36.550Z",
-  "lastSuccessRunId": "2026-12-28T23:55:33.283Z",
+  "lastSuccessAt": "2026-12-29T21:28:15.119Z",
+  "lastSuccessRunId": "2026-12-29T21:28:11.864Z",
   "runs": [
+    {
+      "runId": "2026-12-29T21:28:11.864Z",
+      "startedAt": "2026-12-29T21:28:11.866Z",
+      "finishedAt": "2026-12-29T21:28:15.119Z",
+      "durationSec": 3.3,
+      "ok": true,
+      "partial": false,
+      "newCount": 19,
+      "totalCount": 732,
+      "libraryMethod": "steam-api",
+      "libraryCount": 144,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-28T23:55:33.283Z",
       "startedAt": "2026-12-28T23:55:33.285Z",
