@@ -2,14 +2,14 @@
   "timezone": "Europe/Rome",
   "dailyRunTime": "15:30",
   "lastRun": {
-    "runId": "2026-12-29T21:28:11.864Z",
-    "startedAt": "2026-12-29T21:28:11.866Z",
-    "finishedAt": "2026-12-29T21:28:15.119Z",
+    "runId": "2026-12-30T23:43:56.041Z",
+    "startedAt": "2026-12-30T23:43:56.043Z",
+    "finishedAt": "2026-12-30T23:43:59.309Z",
     "durationSec": 3.3,
     "ok": true,
     "partial": false,
-    "newCount": 19,
-    "totalCount": 732,
+    "newCount": 11,
+    "totalCount": 743,
     "libraryMethod": "steam-api",
     "libraryCount": 144,
     "trigger": "schedule",
@@ -17,7 +17,7 @@
       {
         "name": "Steam News API",
         "ok": true,
-        "items": 72,
+        "items": 78,
         "detail": "55/55 giochi letti",
         "error": null
       },
@@ -42,7 +42,7 @@
       {
         "name": "PC Gamer",
         "ok": true,
-        "items": 4,
+        "items": 5,
         "error": null
       },
       {
@@ -72,7 +72,7 @@
       {
         "name": "Multiplayer.it",
         "ok": true,
-        "items": 10,
+        "items": 6,
         "error": null
       }
     ],
@@ -84,9 +84,22 @@
       }
     ]
   },
-  "lastSuccessAt": "2026-12-29T21:28:15.119Z",
-  "lastSuccessRunId": "2026-12-29T21:28:11.864Z",
+  "lastSuccessAt": "2026-12-30T23:43:59.309Z",
+  "lastSuccessRunId": "2026-12-30T23:43:56.041Z",
   "runs": [
+    {
+      "runId": "2026-12-30T23:43:56.041Z",
+      "startedAt": "2026-12-30T23:43:56.043Z",
+      "finishedAt": "2026-12-30T23:43:59.309Z",
+      "durationSec": 3.3,
+      "ok": true,
+      "partial": false,
+      "newCount": 11,
+      "totalCount": 743,
+      "libraryMethod": "steam-api",
+      "libraryCount": 144,
+      "trigger": "schedule"
+    },
     {
       "runId": "2026-12-29T21:28:11.864Z",
       "startedAt": "2026-12-29T21:28:11.866Z",
